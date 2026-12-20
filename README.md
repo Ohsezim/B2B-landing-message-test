@@ -4,6 +4,8 @@ Three versions of the home page for **Moriz**, an AI agent that pulls data from 
 
 **Live site:** https://ohsezim.github.io/draft-landing-ai/
 
+**Survey:** https://ohsezim.github.io/draft-landing-ai/survey.html?by=portfolio
+
 > Drafts for discussion. Product screens use demo data, and the contact forms on the landing pages don’t submit anything.
 
 ## Context
@@ -22,6 +24,19 @@ Three versions of the home page for **Moriz**, an AI agent that pulls data from 
 | 3 · **Dashboard** | One smart dashboard built to grow with your business | Money leaks through the small stuff: an unpaid invoice, a quote sent three days late, a forgotten document |
 
 Everything below the hero and the pain-point block is identical, so the test isolates the effect of the headline and the framing.
+
+## My role
+
+- Designed the test: structure, scenarios, the 5-second first-impression test and the side-by-side comparison
+- Recruited respondents from the target audience: owners of small and mid-sized businesses and department heads
+
+## Results
+
+**Version 3, “Dashboard”, won.**
+
+- **Clarity and appeal split.** Respondents found version 1, “Order”, the easiest to understand. But they picked version 3 as the most appealing and the one most likely to make them buy.
+- **Why version 3 won:** respondents described it as more positive. Business owners already feel anxious about their business, so a message about growth landed better than one that adds to the worry.
+- **Takeaway:** for this audience, the clearest message isn’t automatically the one that sells. Framing around growth and control beat framing around order and pain.
 
 ## Pages
 
