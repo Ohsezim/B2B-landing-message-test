@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<title>Moriz — короткий тест сайта</title>
+<title>Moriz — quick website test</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap">
 <style>
-/* Один экран — один шаг. Палитра moriz.ai: тёплая бумага, почти чёрный, красный акцент. */
+/* One screen — one step. moriz.ai palette: warm paper, near-black, red accent. */
 :root{
   --bg:#F1ECE6; --surface:#fff; --soft:#F6F2EE; --fg:#1A1612; --muted:#6F6660; --line:#E6DED6;
   --accent:#FF3B30; --accent-soft:#FFEDEA; --on-accent:#fff; --good:#299954;
@@ -45,11 +45,11 @@ textarea{width:100%;min-height:96px;resize:vertical;border:1px solid var(--line)
 .btn:disabled{opacity:.4;cursor:default}
 .nav{position:fixed;left:0;right:0;bottom:0;z-index:6;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
 .nav-in{max-width:760px;margin:0 auto;padding:12px max(16px,env(safe-area-inset-left)) calc(12px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;gap:12px}
-/* мини-копия первого экрана */
+/* mini copy of the hero section */
 .hero{background:radial-gradient(70% 60% at 50% 0%,var(--accent-soft),transparent 70%),var(--surface);border:1px solid var(--line);border-radius:20px;padding:36px 20px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
 .hero .eyebrow{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);opacity:.8}
 .hero.small .eyebrow{font-size:9px}
-/* мини-копия блока боли */
+/* mini copy of the pain-point block */
 .painsec{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px 18px;text-align:left;display:flex;flex-direction:column;gap:10px}
 .painsec h4{font-size:clamp(19px,4vw,24px);line-height:1.15;font-weight:800;letter-spacing:-.01em;margin:0;text-wrap:balance}
 .painsec h4 .acc{color:var(--accent)}
@@ -96,31 +96,31 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:12px;background:var(--s
 <main id="main"></main>
 
 <nav class="nav"><div class="nav-in">
-  <button class="btn ghost" id="back" type="button">Назад</button>
-  <button class="btn" id="next" type="button">Дальше</button>
+  <button class="btn ghost" id="back" type="button">Back</button>
+  <button class="btn" id="next" type="button">Next</button>
 </div></nav>
 
 <script>
-/* ---- Варианты лендингов ---- */
+/* ---- Landing page variants ---- */
 const V = {
-  1:{file:"landing-1-poryadok.html", h1:'Порядок в делах, <span class="acc">который держится сам</span>',
-     sub:"ИИ-агент сам собирает данные из ваших систем и показывает, где бизнес теряет деньги и время — без ручного ввода.",
-     cap:"Покажем, что можно не делать руками. Бесплатно, около 30 минут",
-     pain:'Ваши конкуренты тоже тонут в рутине. <span class="acc">Вопрос, кто выберется первым</span>',
-     painlead:"Ниже — задачи, которые есть в каждой компании. И то, сколько они занимают с Moriz."},
-  2:{file:"landing-2-rost.html", h1:'Компания растёт, <span class="acc">а порядок остаётся</span>',
-     sub:"ИИ-агент сам собирает данные из ваших систем и показывает, где бизнес теряет деньги и время — без ручного ввода.",
-     cap:"Уйдёте с планом: что автоматизировать и с чего начать",
-     pain:'Чтобы расти дальше, вам нужен второй вы. <span class="acc">Или Moriz</span>',
-     painlead:"Ниже — задачи, которые есть в каждой компании. И то, сколько они занимают с Moriz."},
-  3:{file:"landing-3-dashboard.html", h1:'Один смарт-дашборд, <span class="acc">с которым бизнес растёт</span>',
-     sub:"ИИ-агент сам собирает данные из ваших систем и показывает, где бизнес теряет деньги и время — без ручного ввода.",
-     cap:"Уйдёте со списком того, что можно автоматизировать · бесплатно, около 30 минут",
-     pain:'Деньги теряются в мелочах: <span class="acc">счёт без ответа, КП через три дня, забытый акт</span>',
-     painlead:"Ниже — задачи, которые есть в каждой компании. И то, сколько они занимают с Moriz."}
+  1:{file:"landing-1-poryadok.html", h1:'Order in your business <span class="acc">that keeps itself</span>',
+     sub:"An AI agent gathers data from your systems on its own and shows where the business is losing money and time — no manual input.",
+     cap:"We’ll show you what you can stop doing by hand. Free, about 30 minutes",
+     pain:'Your competitors are drowning in routine too. <span class="acc">The question is who gets out first</span>',
+     painlead:"Below are tasks every company has. And how long they take with Moriz."},
+  2:{file:"landing-2-rost.html", h1:'The company grows, <span class="acc">and order stays</span>',
+     sub:"An AI agent gathers data from your systems on its own and shows where the business is losing money and time — no manual input.",
+     cap:"You’ll leave with a plan: what to automate and where to start",
+     pain:'To keep growing, you need a second you. <span class="acc">Or Moriz</span>',
+     painlead:"Below are tasks every company has. And how long they take with Moriz."},
+  3:{file:"landing-3-dashboard.html", h1:'One smart dashboard <span class="acc">your business grows with</span>',
+     sub:"An AI agent gathers data from your systems on its own and shows where the business is losing money and time — no manual input.",
+     cap:"You’ll leave with a list of what can be automated · free, about 30 minutes",
+     pain:'Money gets lost in the small things: <span class="acc">an unanswered invoice, a proposal three days late, a forgotten statement</span>',
+     painlead:"Below are tasks every company has. And how long they take with Moriz."}
 };
-const LETTER = {1:"А",2:"Б",3:"В"};
-/* Куда отправлять ответы: Google Форма «Moriz — коридорный тест». Пусто — режим прототипа. */
+const LETTER = {1:"A",2:"B",3:"C"};
+/* Where to send answers: Google Form “Moriz — hallway test”. Empty means prototype mode. */
 const ENDPOINT = "https://docs.google.com/forms/d/e/1FAIpQLSe4BEqyjdg5-YdBJPYNQEXOhuVS6tdh6v4slRViFHxuerbGkA/formResponse";
 const ENTRY = {
   variant:"1083468938", by:"1862610997", own:"1746173103", routine:"888304951",
@@ -132,131 +132,131 @@ const ENTRY = {
 };
 const BY = new URLSearchParams(location.search).get("by") || "";
 
-/* Вариант: из ссылки ?v=1|2|3, иначе случайно. Запоминаем, чтобы при перезагрузке не сменился. */
+/* Variant: from the link ?v=1|2|3, otherwise random. Remembered so it doesn’t change on reload. */
 function store(k,v){ try{ v===undefined ? localStorage.removeItem(k) : localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
 function load(k){ try{ return JSON.parse(localStorage.getItem(k)||"null"); }catch(e){ return null; } }
 const qv = new URLSearchParams(location.search).get("v");
 let variant = ["1","2","3"].includes(qv) ? +qv : (load("mz2-variant") || (1 + Math.floor(Math.random()*3)));
 store("mz2-variant", variant);
 
-const key = k => "mz2-v" + variant + "-" + k;   // свой прогресс у каждого варианта
-let A = load(key("answers")) || {};   // ответы
+const key = k => "mz2-v" + variant + "-" + k;   // each variant has its own progress
+let A = load(key("answers")) || {};   // answers
 let step = load(key("step")) || 0;
 const save = () => { store(key("answers"), A); store(key("step"), step); };
 
-/* ---- хелперы разметки ---- */
+/* ---- markup helpers ---- */
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const ta = (id,label,ph="") => `<div class="q"><label for="${id}">${label}</label><textarea id="${id}" data-k="${id}" placeholder="${esc(ph)}">${esc(A[id]||"")}</textarea></div>`;
 const chips = (id,label,opts,cls="") => `<div class="q"><span style="font-weight:600">${label}</span><div class="choices ${cls}" role="group" aria-label="${esc(label)}">${opts.map(o=>`<button type="button" class="chip" data-pick="${id}" data-val="${esc(o)}" aria-pressed="${A[id]===o}">${esc(o)}</button>`).join("")}</div></div>`;
 const multi = (id,label,opts,none) => { const sel = Array.isArray(A[id]) ? A[id] : []; return `<div class="q"><span style="font-weight:600">${label}</span><div class="choices" role="group" aria-label="${esc(label)}">${opts.concat([none]).map(o=>`<button type="button" class="chip" data-multi="${id}" data-none="${o===none}" data-val="${esc(o)}" aria-pressed="${sel.includes(o)}">${esc(o)}</button>`).join("")}</div></div>`; };
-const painBlock = v => `<div class="painsec"><h4>${V[v].pain}</h4><p class="lead">${V[v].painlead}</p><div class="seg"><span>Как сейчас</span><span>С Moriz</span></div><div class="row"><b>Вспомнить, что клиент обещал прислать акт до пятницы</b><span>вспомнили в понедельник</span></div><div class="row"><b>Проверить, кто из клиентов прислал документы</b><span>3 ч</span></div></div>`;
-const hero = (v,small) => `<div class="hero${small?" small":""}"><span class="eyebrow">Автоматизация бизнес-процессов с ИИ-агентом</span><h3>${V[v].h1}</h3><p class="sub" style="margin:0">${V[v].sub}</p><span class="cta">Разобрать мои процессы</span><span class="cap">${V[v].cap}</span></div>`;
+const painBlock = v => `<div class="painsec"><h4>${V[v].pain}</h4><p class="lead">${V[v].painlead}</p><div class="seg"><span>Today</span><span>With Moriz</span></div><div class="row"><b>Remember that the client promised to send the statement by Friday</b><span>remembered on Monday</span></div><div class="row"><b>Check which clients have sent documents</b><span>3 h</span></div></div>`;
+const hero = (v,small) => `<div class="hero${small?" small":""}"><span class="eyebrow">Business process automation with an AI agent</span><h3>${V[v].h1}</h3><p class="sub" style="margin:0">${V[v].sub}</p><span class="cta">Review my processes</span><span class="cap">${V[v].cap}</span></div>`;
 
-/* ---- шаги ---- */
+/* ---- steps ---- */
 const STEPS = [
-  { // 0 приветствие
+  { // 0 welcome
     html: () => `<div class="stack">
-      <h1>Привет! Спасибо, что помогаете</h1>
-      <p>Это черновик сайта Moriz. Дизайн ещё будет меняться, на него можно не смотреть. Нам важно понять, ясно ли, что за продукт, и понятны ли тексты.</p>
-      <p class="muted">Займёт минут 10. Если что-то непонятно или скучно — так и пишите, это нам и нужно.</p>
-      ${chips("own","Вы владелец бизнеса или руководите командой?",["У меня свой бизнес","Руковожу командой или отделом","Нет, ни то ни другое"])}
-      ${multi("routine","Что из этого делаете вы или ваша команда хотя бы раз в неделю? Можно выбрать несколько",["Заполняем таблицы или CRM","Сверяем данные или документы","Напоминаем клиентам об оплате или документах","Выясняем у сотрудников, как идут задачи","Собираем отчёты"],"Ничего из этого")}
+      <h1>Hi! Thanks for helping out</h1>
+      <p>This is a draft of the Moriz website. The design will still change, so feel free to ignore it. We want to understand whether it’s clear what the product is and whether the copy makes sense.</p>
+      <p class="muted">It takes about 10 minutes. If something is unclear or boring — say so, that’s exactly what we need.</p>
+      ${chips("own","Do you own a business or lead a team?",["I have my own business","I lead a team or department","No, neither"])}
+      ${multi("routine","Which of these do you or your team do at least once a week? You can choose several",["Fill in spreadsheets or a CRM","Reconcile data or documents","Remind clients about payments or documents","Check with employees on how tasks are going","Compile reports"],"None of these")}
     </div>`,
     ok: () => !!A.own && Array.isArray(A.routine) && A.routine.length > 0 },
-  { // 1 сценарий
-    html: () => A.own==="У меня свой бизнес"
-      ? `<div class="stack"><h1>Представьте ситуацию</h1><div class="card"><p>Вспомните обычную рабочую неделю в вашей компании: заявки и клиенты, задачи сотрудников, оплаты, документы, переписка.</p><p>Представьте, что вы хотите тратить меньше времени на то, чтобы держать всё это под контролем, и ищете, что может помочь. В поиске вам попадается сайт Moriz.</p><p style="margin:0"><b>Смотрите на сайт как владелец: помогло бы это вам?</b></p></div></div>`
-      : A.own==="Руковожу командой или отделом"
-      ? `<div class="stack"><h1>Представьте ситуацию</h1><div class="card"><p>Вспомните свою обычную неделю как руководителя: задачи сотрудников, сроки, договорённости с клиентами и коллегами, отчёты наверх.</p><p>Представьте, что вы хотите меньше времени тратить на то, чтобы знать, кто что делает и как идут дела, и ищете, что может помочь. В поиске вам попадается сайт Moriz.</p><p style="margin:0"><b>Смотрите на сайт как руководитель: помогло бы это вам?</b></p></div></div>`
-      : `<div class="stack"><h1>Представьте, что это ваша компания</h1>
-        <p class="muted">Попробуйте на 10 минут побыть владельцем бизнеса. Чем лучше вы представите себя на этом месте, тем полезнее ответы.</p>
+  { // 1 scenario
+    html: () => A.own==="I have my own business"
+      ? `<div class="stack"><h1>Imagine the situation</h1><div class="card"><p>Think of an ordinary work week at your company: requests and clients, employee tasks, payments, documents, correspondence.</p><p>Imagine you want to spend less time keeping all of this under control, and you’re looking for something that might help. In your search you come across the Moriz website.</p><p style="margin:0"><b>Look at the site as an owner: would this help you?</b></p></div></div>`
+      : A.own==="I lead a team or department"
+      ? `<div class="stack"><h1>Imagine the situation</h1><div class="card"><p>Think of your ordinary week as a manager: employee tasks, deadlines, agreements with clients and colleagues, reports to leadership.</p><p>Imagine you want to spend less time knowing who is doing what and how things are going, and you’re looking for something that might help. In your search you come across the Moriz website.</p><p style="margin:0"><b>Look at the site as a manager: would this help you?</b></p></div></div>`
+      : `<div class="stack"><h1>Imagine this is your company</h1>
+        <p class="muted">Try being a business owner for 10 minutes. The better you put yourself in this role, the more useful your answers.</p>
         <div class="card">
-          <p><b>Вы владелец сервисной компании в Алматы.</b> Ремонтируете и обслуживаете кондиционеры и бытовую технику у клиентов дома и в офисах.</p>
-          <p><b>В команде 15 человек:</b> два менеджера принимают заявки, десять мастеров ездят по адресам, есть бухгалтер и кладовщик.</p>
-          <p><b>Компании 4 года.</b> За последний год клиентов стало почти вдвое больше. Заявки и оплаты ведутся в CRM, график выездов — в Excel, с мастерами и клиентами вы общаетесь в WhatsApp и Telegram.</p>
-          <p><b>Вы хотите расти дальше,</b> но не нанимать управляющего и не сидеть на телефоне до ночи.</p>
-          <p style="margin:0">Вечером вы ищете в интернете, чем можно упростить управление, и находите сайт Moriz.</p>
+          <p><b>You own a service company in Almaty.</b> You repair and maintain air conditioners and home appliances at clients’ homes and offices.</p>
+          <p><b>Your team has 15 people:</b> two managers take requests, ten technicians go out on calls, plus an accountant and a warehouse keeper.</p>
+          <p><b>The company is 4 years old.</b> Over the past year the number of clients has almost doubled. Requests and payments are tracked in a CRM, the visit schedule in Excel, and you communicate with technicians and clients in WhatsApp and Telegram.</p>
+          <p><b>You want to keep growing,</b> but without hiring a general manager or sitting on the phone until late at night.</p>
+          <p style="margin:0">One evening you search online for ways to simplify management and find the Moriz website.</p>
         </div>
-        <p><b>Смотрите на сайт как владелец этой компании:</b> подошло бы это вам?</p></div>`,
+        <p><b>Look at the site as the owner of this company:</b> would this work for you?</p></div>`,
     ok: () => true },
-  { // 2 первый экран на 5 секунд
-    html: () => `<div class="stack" id="peek"><h1>Первое впечатление</h1><p>Сейчас покажем первый экран сайта на 5 секунд. Потом он скроется.</p><div><button class="btn" type="button" id="start">Показать</button></div></div>`,
+  { // 2 hero section for 5 seconds
+    html: () => `<div class="stack" id="peek"><h1>First impression</h1><p>We’ll now show you the website’s hero section for 5 seconds. Then it will disappear.</p><div><button class="btn" type="button" id="start">Show</button></div></div>`,
     ok: () => !!A.seen, after: setupPeek },
-  { // 3 вопросы о первом впечатлении
-    html: () => `<div class="stack"><h1>Не возвращаясь к экрану</h1>
-      ${ta("q_offer","Что, по-вашему, предлагает компания?")}
-      ${ta("q_remember","Что больше всего запомнилось?")}
-      ${ta("q_more","Захотелось узнать больше? Почему?")}</div>`,
+  { // 3 questions about the first impression
+    html: () => `<div class="stack"><h1>Without going back to the screen</h1>
+      ${ta("q_offer","What do you think the company offers?")}
+      ${ta("q_remember","What stuck with you most?")}
+      ${ta("q_more","Did you want to learn more? Why?")}</div>`,
     ok: () => true },
-  { // 4 вся страница
-    html: () => `<div class="stack"><h1>Теперь пролистайте сайт</h1>
-      <p>В своём темпе. Когда закончите — нажмите «Дальше».</p>
-      <iframe class="frame" src="${V[variant].file}" title="Сайт Moriz"></iframe>
-      <p class="muted" style="font-size:13px">Неудобно в окне? <a href="${V[variant].file}" target="_blank" rel="noopener">Открыть в новой вкладке</a>.</p></div>`,
+  { // 4 full page
+    html: () => `<div class="stack"><h1>Now scroll through the site</h1>
+      <p>At your own pace. When you’re done, click “Next”.</p>
+      <iframe class="frame" src="${V[variant].file}" title="Moriz website"></iframe>
+      <p class="muted" style="font-size:13px">Inconvenient in this window? <a href="${V[variant].file}" target="_blank" rel="noopener">Open in a new tab</a>.</p></div>`,
     ok: () => true },
-  { // 5 вопросы о странице
-    html: () => `<div class="stack"><h1>Пара вопросов о сайте</h1>
-      ${ta("q_interest","Что заинтересовало больше всего?")}
-      ${ta("q_boring","На каком блоке стало скучно или непонятно?")}
-      ${chips("q_book","Насколько вероятно, что вы записались бы на бесплатный разбор? 1 — точно нет, 5 — точно да",["1","2","3","4","5"],"scale")}
-      ${ta("q_book_why","Почему?")}</div>`,
+  { // 5 questions about the page
+    html: () => `<div class="stack"><h1>A couple of questions about the site</h1>
+      ${ta("q_interest","What interested you most?")}
+      ${ta("q_boring","Which section became boring or unclear?")}
+      ${chips("q_book","How likely are you to sign up for a free review? 1 — definitely not, 5 — definitely yes",["1","2","3","4","5"],"scale")}
+      ${ta("q_book_why","Why?")}</div>`,
     ok: () => !!A.q_book },
-  { // 6 сравнение первых экранов
-    html: () => `<div class="stack"><h1>Три варианта первого экрана</h1>
-      <p>Посмотрите на все три и выберите.</p>
+  { // 6 comparing hero sections
+    html: () => `<div class="stack"><h1>Three versions of the hero section</h1>
+      <p>Look at all three and choose.</p>
       ${[1,2,3].map(v=>`<div class="opt" aria-pressed="false"><span class="tag">${LETTER[v]}</span>${hero(v,true)}</div>`).join("")}
-      ${chips("h_clear","Какой заголовок самый понятный?",["А","Б","В"])}
-      ${chips("h_hook","Какой больше всего цепляет?",["А","Б","В"])}
-      ${ta("h_why","Почему?")}</div>`,
+      ${chips("h_clear","Which headline is the clearest?",["A","B","C"])}
+      ${chips("h_hook","Which one grabs you most?",["A","B","C"])}
+      ${ta("h_why","Why?")}</div>`,
     ok: () => !!A.h_clear && !!A.h_hook },
-  { // 7 сравнение боли
-    html: () => `<div class="stack"><h1>Три варианта второго экрана</h1>
-      <p>Какую из этих ситуаций вам сильнее всего хотелось бы решить? Нажмите на вариант.</p>
+  { // 7 comparing pain points
+    html: () => `<div class="stack"><h1>Three versions of the second section</h1>
+      <p>Which of these situations would you most like to solve? Click an option.</p>
       ${[1,2,3].map(v=>`<button type="button" class="opt pick" data-pick="p_best" data-val="${LETTER[v]}" aria-pressed="${A.p_best===LETTER[v]}"><span class="tag">${LETTER[v]}</span>${painBlock(v)}</button>`).join("")}
-      ${chips("p_not","А какая совсем не про вас?",["А","Б","В","Все про меня"])}
-      ${ta("p_why","Почему?")}</div>`,
+      ${chips("p_not","And which one doesn’t apply to you at all?",["A","B","C","All of them apply to me"])}
+      ${ta("p_why","Why?")}</div>`,
     ok: () => !!A.p_best },
-  { // 8 итог
-    html: () => `<div class="stack"><h1>И последнее</h1>
-      ${ta("f_change","Что бы вы изменили на странице в первую очередь?")}
-      ${ta("f_like","Что понравилось больше всего?")}</div>`,
+  { // 8 wrap-up
+    html: () => `<div class="stack"><h1>One last thing</h1>
+      ${ta("f_change","What would you change on the page first?")}
+      ${ta("f_like","What did you like most?")}</div>`,
     ok: () => true },
-  { // 9 спасибо
-    html: () => `<div class="stack"><h1>Спасибо!</h1>
-      <p>Ваши ответы очень помогут.</p>
-      ${ENDPOINT ? (A.sendError ? `<p class="proto">Ответы не отправились — нет связи. <button class="btn ghost" type="button" id="resend">Отправить ещё раз</button></p>` : `<p class="muted">Ответы сохранены.</p>`)
-        : `<p class="proto">Это прототип: ответы пока никуда не отправляются и показаны ниже.</p><pre>${esc(JSON.stringify(payload(),null,2))}</pre>`}
-      ${ENDPOINT ? "" : `<div><button class="btn ghost" type="button" id="restart">Пройти заново</button></div>`}</div>`,
+  { // 9 thank you
+    html: () => `<div class="stack"><h1>Thank you!</h1>
+      <p>Your answers will help a lot.</p>
+      ${ENDPOINT ? (A.sendError ? `<p class="proto">Answers weren’t sent — no connection. <button class="btn ghost" type="button" id="resend">Try again</button></p>` : `<p class="muted">Answers saved.</p>`)
+        : `<p class="proto">This is a prototype: answers aren’t sent anywhere yet and are shown below.</p><pre>${esc(JSON.stringify(payload(),null,2))}</pre>`}
+      ${ENDPOINT ? "" : `<div><button class="btn ghost" type="button" id="restart">Start over</button></div>`}</div>`,
     ok: () => true }
 ];
 
-/* ---- первый экран на 5 секунд ---- */
+/* ---- hero section for 5 seconds ---- */
 let peekStop = null;
 function setupPeek(){
   const b = document.getElementById("start"); if(!b) return;
   b.onclick = () => {
     const box = document.getElementById("peek");
     let n = 5;
-    box.innerHTML = `<div class="timer"><span class="n" id="n">5</span><span>сек</span></div>${hero(variant)}`;
+    box.innerHTML = `<div class="timer"><span class="n" id="n">5</span><span>s</span></div>${hero(variant)}`;
     window.scrollTo({top:0});
     const t = setInterval(() => {
       n--; const el = document.getElementById("n"); if (el) el.textContent = n;
       if (n <= 0) { peekStop(); A.seen = true; step = 3; save(); render(); window.scrollTo({top:0}); }
     }, 1000);
-    // свернули браузер или ушли в другое приложение — экран не увидели, показываем заново
+    // browser minimized or switched to another app — the screen wasn’t seen, show it again
     const onHide = () => { if (document.hidden) { peekStop(); render(); } };
     document.addEventListener("visibilitychange", onHide);
     peekStop = () => { clearInterval(t); document.removeEventListener("visibilitychange", onHide); peekStop = null; };
   };
 }
 
-/* ---- отрисовка ---- */
+/* ---- rendering ---- */
 function render(){
   if (peekStop) peekStop();
   const S = STEPS[step];
   document.getElementById("main").innerHTML = S.html();
   document.getElementById("bar").style.width = (step/(STEPS.length-1)*100) + "%";
-  document.getElementById("stepn").textContent = step < STEPS.length-1 ? `Шаг ${step+1} из ${STEPS.length-1}` : "Готово";
+  document.getElementById("stepn").textContent = step < STEPS.length-1 ? `Step ${step+1} of ${STEPS.length-1}` : "Done";
   document.querySelectorAll("textarea[data-k]").forEach(t => t.oninput = () => { A[t.dataset.k] = t.value; save(); });
   document.querySelectorAll("[data-pick]").forEach(b => b.onclick = () => { A[b.dataset.pick] = b.dataset.val; save(); render(); });
   document.querySelectorAll("[data-multi]").forEach(b => b.onclick = () => {
@@ -264,7 +264,7 @@ function render(){
     let sel = Array.isArray(A[k]) ? A[k].slice() : [];
     if (sel.includes(v)) sel = sel.filter(x => x !== v);
     else if (isNone) sel = [v];
-    else sel = sel.filter(x => x !== "Ничего из этого").concat(v);
+    else sel = sel.filter(x => x !== "None of these").concat(v);
     A[k] = sel; save(); render();
   });
   const r = document.getElementById("restart"); if (r) r.onclick = () => { A = {}; step = 0; store("mz2-variant"); variant = ["1","2","3"].includes(qv) ? +qv : 1 + Math.floor(Math.random()*3); store("mz2-variant", variant); save(); render(); };
@@ -273,10 +273,10 @@ function render(){
   back.hidden = step === 0 || step === STEPS.length-1;
   next.hidden = step === STEPS.length-1;
   next.disabled = !S.ok();
-  next.textContent = step === STEPS.length-2 ? "Отправить" : "Дальше";
+  next.textContent = step === STEPS.length-2 ? "Submit" : "Next";
 }
-/* ---- отправка ответов ---- */
-function payload(){ return Object.assign({ variant: variant + " · " + {1:"Порядок",2:"Рост",3:"Дашборд"}[variant], by: BY }, A, { seen: undefined, sent: undefined, sendError: undefined }); }
+/* ---- sending answers ---- */
+function payload(){ return Object.assign({ variant: variant + " · " + {1:"Order",2:"Growth",3:"Dashboard"}[variant], by: BY }, A, { seen: undefined, sent: undefined, sendError: undefined }); }
 async function send(){
   if (!ENDPOINT || A.sent) return;
   try {
