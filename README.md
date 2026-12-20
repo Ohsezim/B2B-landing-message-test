@@ -4,7 +4,7 @@ Three versions of the home page for **Moriz**, an AI agent that gathers data fro
 
 **Live site:** https://ohsezim.github.io/draft-landing-ai/
 
-> These are drafts for discussion. Product screens use demo data, and the forms don't submit anything.
+> These are drafts for discussion. Product screens use demo data, and the contact forms on the landing pages don't submit anything.
 
 ## Pages
 
@@ -27,7 +27,7 @@ The three versions differ only in the hero section and the pain-point block. The
 5. Side-by-side comparison of all three hero sections and all three pain-point blocks
 6. Open feedback: what to change first and what worked
 
-The version is set by `?v=1`, `?v=2` or `?v=3` in the link, otherwise it's picked at random and remembered on reload. Without a Google Form URL configured, the survey runs in prototype mode and shows answers on screen instead of sending them.
+The version is set by `?v=1`, `?v=2` or `?v=3` in the link, otherwise it's picked at random and remembered on reload. Answers are sent to a Google Form (`ENDPOINT` in `survey.html`). If `ENDPOINT` is left empty, the survey runs in prototype mode and shows answers on screen instead.
 
 ## Tech
 
