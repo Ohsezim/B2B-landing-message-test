@@ -103,21 +103,21 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:12px;background:var(--s
 <script>
 /* ---- Landing page variants ---- */
 const V = {
-  1:{file:"landing-1-poryadok.html", h1:'Order in your business <span class="acc">that keeps itself</span>',
-     sub:"An AI agent gathers data from your systems on its own and shows where the business is losing money and time — no manual input.",
-     cap:"We’ll show you what you can stop doing by hand. Free, about 30 minutes",
-     pain:'Your competitors are drowning in routine too. <span class="acc">The question is who gets out first</span>',
-     painlead:"Below are tasks every company has. And how long they take with Moriz."},
-  2:{file:"landing-2-rost.html", h1:'The company grows, <span class="acc">and order stays</span>',
-     sub:"An AI agent gathers data from your systems on its own and shows where the business is losing money and time — no manual input.",
-     cap:"You’ll leave with a plan: what to automate and where to start",
-     pain:'To keep growing, you need a second you. <span class="acc">Or Moriz</span>',
-     painlead:"Below are tasks every company has. And how long they take with Moriz."},
-  3:{file:"landing-3-dashboard.html", h1:'One smart dashboard <span class="acc">your business grows with</span>',
-     sub:"An AI agent gathers data from your systems on its own and shows where the business is losing money and time — no manual input.",
-     cap:"You’ll leave with a list of what can be automated · free, about 30 minutes",
-     pain:'Money gets lost in the small things: <span class="acc">an unanswered invoice, a proposal three days late, a forgotten statement</span>',
-     painlead:"Below are tasks every company has. And how long they take with Moriz."}
+  1:{file:"landing-1-poryadok.html", h1:'Your business, in order. <span class="acc">And it stays that way.</span>',
+     sub:"An AI agent pulls data from the tools you already use and shows where your business is leaking time and money — no manual data entry.",
+     cap:"We’ll show you what you can stop doing by hand. Free, ~30 minutes",
+     pain:'Your competitors are buried in busywork too. <span class="acc">The question is who digs out first</span>',
+     painlead:"Here are tasks every company deals with — and how long they take with Moriz."},
+  2:{file:"landing-2-rost.html", h1:'Your company grows. <span class="acc">The chaos doesn’t.</span>',
+     sub:"An AI agent pulls data from the tools you already use and shows where your business is leaking time and money — no manual data entry.",
+     cap:"You’ll leave with a plan: what to automate first",
+     pain:'To keep growing, you’d need a clone of yourself. <span class="acc">Or Moriz</span>',
+     painlead:"Here are tasks every company deals with — and how long they take with Moriz."},
+  3:{file:"landing-3-dashboard.html", h1:'One smart dashboard <span class="acc">built to grow with your business</span>',
+     sub:"An AI agent pulls data from the tools you already use and shows where your business is leaking time and money — no manual data entry.",
+     cap:"You’ll leave with a list of what to automate · free, ~30 minutes",
+     pain:'Money leaks through the small stuff: <span class="acc">an unpaid invoice, a quote sent three days late, a forgotten document</span>',
+     painlead:"Here are tasks every company deals with — and how long they take with Moriz."}
 };
 const LETTER = {1:"A",2:"B",3:"C"};
 /* Where to send answers: Google Form “Moriz — hallway test”. Empty means prototype mode. */
@@ -150,7 +150,7 @@ const ta = (id,label,ph="") => `<div class="q"><label for="${id}">${label}</labe
 const chips = (id,label,opts,cls="") => `<div class="q"><span style="font-weight:600">${label}</span><div class="choices ${cls}" role="group" aria-label="${esc(label)}">${opts.map(o=>`<button type="button" class="chip" data-pick="${id}" data-val="${esc(o)}" aria-pressed="${A[id]===o}">${esc(o)}</button>`).join("")}</div></div>`;
 const multi = (id,label,opts,none) => { const sel = Array.isArray(A[id]) ? A[id] : []; return `<div class="q"><span style="font-weight:600">${label}</span><div class="choices" role="group" aria-label="${esc(label)}">${opts.concat([none]).map(o=>`<button type="button" class="chip" data-multi="${id}" data-none="${o===none}" data-val="${esc(o)}" aria-pressed="${sel.includes(o)}">${esc(o)}</button>`).join("")}</div></div>`; };
 const painBlock = v => `<div class="painsec"><h4>${V[v].pain}</h4><p class="lead">${V[v].painlead}</p><div class="seg"><span>Today</span><span>With Moriz</span></div><div class="row"><b>Remember that the client promised to send the statement by Friday</b><span>remembered on Monday</span></div><div class="row"><b>Check which clients have sent documents</b><span>3 h</span></div></div>`;
-const hero = (v,small) => `<div class="hero${small?" small":""}"><span class="eyebrow">Business process automation with an AI agent</span><h3>${V[v].h1}</h3><p class="sub" style="margin:0">${V[v].sub}</p><span class="cta">Review my processes</span><span class="cap">${V[v].cap}</span></div>`;
+const hero = (v,small) => `<div class="hero${small?" small":""}"><span class="eyebrow">AI agent for business operations</span><h3>${V[v].h1}</h3><p class="sub" style="margin:0">${V[v].sub}</p><span class="cta">Get a free process review</span><span class="cap">${V[v].cap}</span></div>`;
 
 /* ---- steps ---- */
 const STEPS = [

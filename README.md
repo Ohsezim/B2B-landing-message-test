@@ -11,9 +11,9 @@ Three versions of the home page for **Moriz**, an AI agent that gathers data fro
 | File | What it is |
 |---|---|
 | `index.html` | Entry page with links to the three versions |
-| `landing-1-poryadok.html` | Version 1, **“Order”**: order in your business that keeps itself |
-| `landing-2-rost.html` | Version 2, **“Growth”**: the company grows and order stays |
-| `landing-3-dashboard.html` | Version 3, **“Dashboard”**: one smart dashboard your business grows with |
+| `landing-1-poryadok.html` | Version 1, **“Order”**: “Your business, in order. And it stays that way.” |
+| `landing-2-rost.html` | Version 2, **“Growth”**: “Your company grows. The chaos doesn’t.” |
+| `landing-3-dashboard.html` | Version 3, **“Dashboard”**: “One smart dashboard built to grow with your business” |
 | `survey.html` | A ~10-minute hallway test of the landing pages |
 
 The three versions differ only in the hero section and the pain-point block. The rest of the page is the same, so the test isolates the effect of the headline and the framing.
