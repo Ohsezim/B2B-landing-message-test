@@ -2,9 +2,9 @@
 
 Three versions of the home page for **Moriz**, an AI agent that pulls data from the tools a company already uses (CRM, email, spreadsheets, 1C exports) and shows where the business is leaking time and money. A short survey tests which message lands best with business owners.
 
-**Live site:** https://ohsezim.github.io/draft-landing-ai/
+**Live site:** https://ohsezim.github.io/B2B-landing-message-test/
 
-**Survey:** https://ohsezim.github.io/draft-landing-ai/survey.html?by=portfolio
+**Survey:** https://ohsezim.github.io/B2B-landing-message-test/survey.html?by=portfolio
 
 > Drafts for discussion. Product screens use demo data, and the contact forms on the landing pages don’t submit anything.
 
