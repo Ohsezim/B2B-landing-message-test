@@ -34,6 +34,7 @@ a{color:inherit}
 /* draft banner */
 .banner{background:var(--ink);color:#d9d2ca;font-size:13px;padding:8px 0;text-align:center}
 .banner b{color:#fff;font-weight:600}
+.embed .banner{display:none}
 
 /* nav */
 header{position:sticky;top:0;z-index:10;background:rgba(250,248,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
@@ -229,6 +230,7 @@ footer .logo{font-size:16px;color:var(--ink)}
 </style>
 </head>
 <body>
+<script>if(window.self!==window.top)document.documentElement.classList.add("embed")</script>
 
 <div class="banner"><b>Draft, version 2 of 3: “Growth”.</b> Only the hero and the pain-point block differ between versions.</div>
 

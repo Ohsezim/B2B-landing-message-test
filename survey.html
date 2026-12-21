@@ -71,8 +71,10 @@ textarea{width:100%;min-height:96px;resize:vertical;border:1px solid var(--line)
 .hero.small .sub{font-size:13px}
 .hero.small .cta{font-size:11px;padding:6px 12px}
 .hero.small .cap{font-size:10px}
-.timer{display:flex;align-items:center;gap:12px;font-weight:700}
-.timer .n{font-size:28px;font-variant-numeric:tabular-nums;color:var(--accent);min-width:2ch}
+.timer{display:flex;align-items:baseline;gap:6px;font-weight:600;color:var(--muted)}
+.peek{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface);height:min(72vh,520px)}
+.peek iframe{width:100%;height:100%;border:0;display:block;pointer-events:none}
+.timer .n{font-size:28px;color:var(--fg);min-width:0!important;font-variant-numeric:tabular-nums;color:var(--accent);min-width:2ch}
 .hidden-note{text-align:center;padding:48px 16px}
 .frame{width:100%;height:70vh;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
 .opt{position:relative;cursor:pointer;border:2px solid transparent;border-radius:22px;padding:4px;transition:border-color .15s}
@@ -104,20 +106,20 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:12px;background:var(--s
 /* ---- Landing page variants ---- */
 const V = {
   1:{file:"landing-1-poryadok.html", h1:'Your business, in order. <span class="acc">And it stays that way.</span>',
-     sub:"An AI agent pulls data from the tools you already use and shows where your business is leaking time and money — no manual data entry.",
-     cap:"We’ll show you what you can stop doing by hand. Free, ~30 minutes",
+     sub:"An AI agent pulls data from the tools you already use and shows where your business is leaking time and money. No manual data entry.",
+     cap:"We’ll show you what you can stop doing by hand. Free, about 30 minutes.",
      pain:'Your competitors are buried in busywork too. <span class="acc">The question is who digs out first</span>',
-     painlead:"Here are tasks every company deals with — and how long they take with Moriz."},
+     painlead:"Six jobs every company does each week, and how long they take today compared with Moriz."},
   2:{file:"landing-2-rost.html", h1:'Your company grows. <span class="acc">The chaos doesn’t.</span>',
-     sub:"An AI agent pulls data from the tools you already use and shows where your business is leaking time and money — no manual data entry.",
-     cap:"You’ll leave with a plan: what to automate first",
+     sub:"An AI agent pulls data from the tools you already use and shows where your business is leaking time and money. No manual data entry.",
+     cap:"You’ll leave with a plan for what to automate first. Free, about 30 minutes.",
      pain:'To keep growing, you’d need a clone of yourself. <span class="acc">Or Moriz</span>',
-     painlead:"Here are tasks every company deals with — and how long they take with Moriz."},
+     painlead:"Six jobs every company does each week, and how long they take today compared with Moriz."},
   3:{file:"landing-3-dashboard.html", h1:'One smart dashboard <span class="acc">built to grow with your business</span>',
-     sub:"An AI agent pulls data from the tools you already use and shows where your business is leaking time and money — no manual data entry.",
-     cap:"You’ll leave with a list of what to automate · free, ~30 minutes",
+     sub:"An AI agent pulls data from the tools you already use and shows where your business is leaking time and money. No manual data entry.",
+     cap:"You’ll leave with a list of what to automate. Free, about 30 minutes.",
      pain:'Money leaks through the small stuff: <span class="acc">an unpaid invoice, a quote sent three days late, a forgotten document</span>',
-     painlead:"Here are tasks every company deals with — and how long they take with Moriz."}
+     painlead:"Six jobs every company does each week, and how long they take today compared with Moriz."}
 };
 const LETTER = {1:"A",2:"B",3:"C"};
 /* Where to send answers: Google Form “Moriz — hallway test”. Empty means prototype mode. */
@@ -136,10 +138,10 @@ const BY = new URLSearchParams(location.search).get("by") || "";
 function store(k,v){ try{ v===undefined ? localStorage.removeItem(k) : localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
 function load(k){ try{ return JSON.parse(localStorage.getItem(k)||"null"); }catch(e){ return null; } }
 const qv = new URLSearchParams(location.search).get("v");
-let variant = ["1","2","3"].includes(qv) ? +qv : (load("mz2-variant") || (1 + Math.floor(Math.random()*3)));
-store("mz2-variant", variant);
+let variant = ["1","2","3"].includes(qv) ? +qv : (load("mz3-variant") || (1 + Math.floor(Math.random()*3)));
+store("mz3-variant", variant);
 
-const key = k => "mz2-v" + variant + "-" + k;   // each variant has its own progress
+const key = k => "mz3-v" + variant + "-" + k;   // each variant has its own progress
 let A = load(key("answers")) || {};   // answers
 let step = load(key("step")) || 0;
 const save = () => { store(key("answers"), A); store(key("step"), step); };
@@ -237,7 +239,8 @@ function setupPeek(){
   b.onclick = () => {
     const box = document.getElementById("peek");
     let n = 5;
-    box.innerHTML = `<div class="timer"><span class="n" id="n">5</span><span>s</span></div>${hero(variant)}`;
+    box.innerHTML = `<div class="timer">Disappears in <span class="n" id="n">5</span> s</div><div class="peek"><iframe src="${V[variant].file}" title="Moriz website, first screen" scrolling="no" tabindex="-1"></iframe></div>`;
+    fitPeek();
     window.scrollTo({top:0});
     const t = setInterval(() => {
       n--; const el = document.getElementById("n"); if (el) el.textContent = n;
@@ -249,6 +252,13 @@ function setupPeek(){
     peekStop = () => { clearInterval(t); document.removeEventListener("visibilitychange", onHide); peekStop = null; };
   };
 }
+
+function fitPeek(){
+  const box=document.querySelector(".peek"), f=box&&box.querySelector("iframe"); if(!f) return;
+  const W=1280, w=box.clientWidth;
+  if (w >= 600) { const k=w/W; f.style.width=W+"px"; f.style.height=(box.clientHeight/k)+"px"; f.style.transform=`scale(${k})`; f.style.transformOrigin="0 0"; }
+}
+window.addEventListener("resize", fitPeek);
 
 /* ---- rendering ---- */
 function render(){
@@ -267,7 +277,7 @@ function render(){
     else sel = sel.filter(x => x !== "None of these").concat(v);
     A[k] = sel; save(); render();
   });
-  const r = document.getElementById("restart"); if (r) r.onclick = () => { A = {}; step = 0; store("mz2-variant"); variant = ["1","2","3"].includes(qv) ? +qv : 1 + Math.floor(Math.random()*3); store("mz2-variant", variant); save(); render(); };
+  const r = document.getElementById("restart"); if (r) r.onclick = () => { A = {}; step = 0; store("mz3-variant"); variant = ["1","2","3"].includes(qv) ? +qv : 1 + Math.floor(Math.random()*3); store("mz3-variant", variant); save(); render(); };
   if (S.after) S.after();
   const back = document.getElementById("back"), next = document.getElementById("next");
   back.hidden = step === 0 || step === STEPS.length-1;
