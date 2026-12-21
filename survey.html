@@ -286,7 +286,7 @@ function render(){
   next.textContent = step === STEPS.length-2 ? "Submit" : "Next";
 }
 /* ---- sending answers ---- */
-function payload(){ return Object.assign({ variant: variant + " · " + {1:"Order",2:"Growth",3:"Dashboard"}[variant], by: BY }, A, { seen: undefined, sent: undefined, sendError: undefined }); }
+function payload(){ return Object.assign({ variant: variant + " · " + {1:"Order",2:"Second you",3:"Dashboard"}[variant], by: BY }, A, { seen: undefined, sent: undefined, sendError: undefined }); }
 async function send(){
   if (!ENDPOINT || A.sent) return;
   try {
