@@ -1,6 +1,6 @@
 # The clearest message didn’t sell: testing three pitches for an AI agent
 
-**TL;DR.** Moriz needed one core message before spending on traffic. I tested three framings with 124 people from the target audience, comparing the hero and the pain-point block separately. 88% picked the “Dashboard” hero as the one that made them want to buy, even though “Order” was easier to understand. In the pain-point block, 81% picked “Chaos”. “Dashboard” became Moriz’s main message everywhere.
+**TL;DR.** Moriz needed one core message before spending on traffic. I tested three framings with 124 people from the target audience, comparing the hero and the pain-point block separately. 88% picked the “Dashboard” hero as the one that made them want to buy, even though “Order” was easier to understand. In the pain-point block, 81% picked “Chaos”. Both winners now run together on the Moriz website.
 
 **Live pages:** https://ohsezim.github.io/B2B-landing-message-test/
 
@@ -13,7 +13,7 @@
 | **Audience** | Business owners and department heads |
 | **My role** | Test design, respondent recruitment, analysis |
 | **Sample** | 124 responses |
-| **Outcome** | Winning message shipped as the core message across the website and marketing |
+| **Outcome** | Both winners shipped together on the website; “Dashboard” is the core message across marketing |
 
 ## Problem
 
@@ -57,7 +57,7 @@ The hero and the pain-point block were compared separately, and they had differe
 
 ## Decision
 
-“Dashboard” became Moriz’s core message. It now leads the website and is used across marketing.
+The live Moriz website combines the two winners: the “Dashboard” hero with the “Chaos” pain-point block. “Dashboard” became the core message across marketing.
 
 ## What’s next
 
