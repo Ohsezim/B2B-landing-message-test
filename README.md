@@ -53,7 +53,7 @@ The hero and the pain-point block were compared separately, and they had differe
 
 - **Clear isn’t the same as compelling.** Respondents found “Order” the easiest to understand. But understanding didn’t turn into wanting: “Dashboard” was the one they said motivated them to buy.
 - **Owners don’t need more worry.** Respondents called “Dashboard” more positive. Business owners already carry anxiety about their company, so a message about seeing and growing the business landed better than one built on pain and competition.
-- **The winning pain point names a limit, not a threat.** The other two pain blocks lead with something to fear: competitors pulling ahead, money leaking away. “Second you” names the owner’s own ceiling — there’s only one of you — and offers a way past it. It’s the same pattern as the hero: respondents responded to relief, not alarm.
+- **The winning pain point names a limit, not a threat.** The other two pain blocks lead with something to fear: competitors pulling ahead, money leaking away. “Second you” names the owner’s own ceiling — there’s only one of you — and offers a way past it. It’s the same pattern as the hero: respondents reacted to relief, not alarm.
 
 ## Decision
 
