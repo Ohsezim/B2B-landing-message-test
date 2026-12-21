@@ -1,6 +1,6 @@
 # The clearest message didn’t sell: testing three pitches for an AI agent
 
-**TL;DR.** Moriz needed one core message before spending on traffic. I tested three framings with 124 people from the target audience, comparing the hero and the pain-point block separately. About 80% picked the “Dashboard” hero as the one that made them want to buy, even though “Order” was easier to understand. In the pain-point block, “Second you” won. “Dashboard” became Moriz’s main message everywhere.
+**TL;DR.** Moriz needed one core message before spending on traffic. I tested three framings with 124 people from the target audience, comparing the hero and the pain-point block separately. 88% picked the “Dashboard” hero as the one that made them want to buy, even though “Order” was easier to understand. In the pain-point block, 81% picked “Chaos”. “Dashboard” became Moriz’s main message everywhere.
 
 **Live pages:** https://ohsezim.github.io/B2B-landing-message-test/
 
@@ -17,7 +17,7 @@
 
 ## Problem
 
-Moriz could be pitched three ways: as **order** (nothing falls through the cracks), as a **second you** (keep growing without cloning yourself) or as a **dashboard** (one place to see the whole business). Each framing leads to a different homepage, different ads and different sales conversations. Choosing by gut feeling meant risking the first marketing budget on the wrong story.
+Moriz could be pitched three ways: as **order** (nothing falls through the cracks), as **chaos** (growth without the chaos that comes with it) or as a **dashboard** (one place to see the whole business). Each framing leads to a different homepage, different ads and different sales conversations. Choosing by gut feeling meant risking the first marketing budget on the wrong story.
 
 ## Approach
 
@@ -25,12 +25,12 @@ Moriz could be pitched three ways: as **order** (nothing falls through the crack
 
 **One variable at a time.** The three landing pages differ only in the hero and the pain-point block. Everything below is identical, so differences in reaction come from the framing, not the page.
 
-<img src="docs/version-1-order.png" width="32%" alt="Version 1, Order"> <img src="docs/version-2-second-you.png" width="32%" alt="Version 2, Second you"> <img src="docs/version-3-dashboard.png" width="32%" alt="Version 3, Dashboard">
+<img src="docs/version-1-order.png" width="32%" alt="Version 1, Order"> <img src="docs/version-2-chaos.png" width="32%" alt="Version 2, Chaos"> <img src="docs/version-3-dashboard.png" width="32%" alt="Version 3, Dashboard">
 
 | | Hero | Pain point |
 |---|---|---|
 | **1 · Order** | Your business, in order. And it stays that way. | Your competitors are buried in busywork too. The question is who digs out first. |
-| **2 · Second you** | Your company grows. The chaos doesn’t. | To keep growing, you’d need a clone of yourself. Or Moriz. |
+| **2 · Chaos** | Your company grows. The chaos doesn’t. | To keep growing, you’d need a clone of yourself. Or Moriz. |
 | **3 · Dashboard** | One smart dashboard built to grow with your business | Money leaks through the small stuff: an unpaid invoice, a quote sent three days late, a forgotten document. |
 
 **Two kinds of signal in one survey.** Each respondent first saw one random version on its own, the way a real visitor would:
@@ -48,12 +48,12 @@ The hero and the pain-point block were compared separately, and they had differe
 
 | Block | Winner | |
 |---|---|---|
-| Hero | **3 · Dashboard** | About 80% chose it as the message that makes them want to buy |
-| Pain point | **2 · Second you** | “To keep growing, you’d need a clone of yourself. Or Moriz.” |
+| Hero | **3 · Dashboard** | 88% chose it as the message that makes them want to buy |
+| Pain point | **2 · Chaos** | 81% chose “To keep growing, you’d need a clone of yourself. Or Moriz.” |
 
 - **Clear isn’t the same as compelling.** Respondents found “Order” the easiest to understand. But understanding didn’t turn into wanting: “Dashboard” was the one they said motivated them to buy.
 - **Owners don’t need more worry.** Respondents called “Dashboard” more positive. Business owners already carry anxiety about their company, so a message about seeing and growing the business landed better than one built on pain and competition.
-- **The winning pain point names a limit, not a threat.** The other two pain blocks lead with something to fear: competitors pulling ahead, money leaking away. “Second you” names the owner’s own ceiling — there’s only one of you — and offers a way past it. It’s the same pattern as the hero: respondents reacted to relief, not alarm.
+- **The winning pain point names a limit, not a threat.** The other two pain blocks lead with something to fear: competitors pulling ahead, money leaking away. The “Chaos” pain block names the owner’s own ceiling — there’s only one of you — and offers a way past it. It’s the same pattern as the hero: respondents reacted to relief, not alarm.
 
 ## Decision
 
@@ -61,7 +61,7 @@ The hero and the pain-point block were compared separately, and they had differe
 
 ## What’s next
 
-The natural next round is testing different wordings of the winning message within the same frame. We chose not to run it yet. With roughly 80% preferring one direction, the positioning question was answered, and at startup speed shipping a strong message mattered more than polishing it.
+The natural next round is testing different wordings of the winning message within the same frame. We chose not to run it yet. With 88% preferring one hero and 81% one pain block, the positioning question was answered, and at startup speed shipping a strong message mattered more than polishing it.
 
 ## How it’s built
 
