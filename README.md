@@ -17,7 +17,7 @@
 
 ## Problem
 
-Moriz could be pitched three ways: as **order** (nothing falls through the cracks), as **chaos** (growth without the chaos that comes with it) or as a **dashboard** (one place to see the whole business). Each framing leads to a different homepage, different ads and different sales conversations. Choosing by gut feeling meant risking the first marketing budget on the wrong story.
+Moriz could be pitched three ways: as **order** (nothing falls through the cracks), as a cure for **chaos** (keep growing without things falling apart) or as a **dashboard** (one place to see the whole business). Each framing leads to a different homepage, different ads and different sales conversations. Choosing by gut feeling meant risking the first marketing budget on the wrong story.
 
 ## Approach
 
