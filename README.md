@@ -1,6 +1,6 @@
-# Moriz: which message sells an AI agent to SMB owners?
+# The clearest message didn’t sell: testing three pitches for an AI agent
 
-Three landing pages, one product, one question: which hero message makes a small-business owner want to buy? I designed a message test, recruited 124 people from the target audience and found that the clearest message wasn’t the one that sold.
+**TL;DR.** Moriz needed one core message before spending on traffic. I tested three framings with 124 people from the target audience. About 80% picked the “Dashboard” message as the one that made them want to buy, even though the “Order” message was easier to understand. “Dashboard” became Moriz’s main message everywhere.
 
 **Live pages:** https://ohsezim.github.io/B2B-landing-message-test/
 
@@ -11,17 +11,21 @@ Three landing pages, one product, one question: which hero message makes a small
 | **Product** | Moriz, an AI agent that pulls data from a company’s CRM, email, spreadsheets and accounting exports and shows where the business is leaking time and money |
 | **Market** | CIS, small and mid-sized businesses |
 | **Audience** | Business owners and department heads |
-| **Price point** | From $89 per month |
-| **My role** | Test design and respondent recruitment |
-| **Sample** | 124 responses, analysed qualitatively |
+| **My role** | Test design, respondent recruitment, analysis |
+| **Sample** | 124 responses |
+| **Outcome** | Winning message shipped as the core message across the website and marketing |
 
-## The question
+## Problem
 
-Moriz could be pitched three ways: as **order** (fewer things falling through the cracks), as **growth** (scale without hiring a second you) or as a **dashboard** (one place to see the whole business). Each framing points to a different first impression, a different landing page and eventually a different ad. Picking one by gut feeling before spending on traffic was the risk.
+Moriz could be pitched three ways: as **order** (nothing falls through the cracks), as **growth** (scale without cloning yourself) or as a **dashboard** (one place to see the whole business). Each framing leads to a different homepage, different ads and different sales conversations. Choosing by gut feeling meant risking the first marketing budget on the wrong story.
 
-## Three versions
+## Approach
 
-Only the hero and the pain-point block change. Everything below them is identical, so any difference in reaction comes from the framing.
+**A message test, not an A/B test.** An early-stage product doesn’t have the traffic for a statistically meaningful A/B test, and conversion data alone wouldn’t explain *why* a message works. A survey with controlled exposure gave both a choice and the reasons behind it.
+
+**One variable at a time.** The three landing pages differ only in the hero and the pain-point block. Everything below is identical, so differences in reaction come from the framing, not the page.
+
+<img src="docs/version-1-order.png" width="32%" alt="Version 1, Order"> <img src="docs/version-2-growth.png" width="32%" alt="Version 2, Growth"> <img src="docs/version-3-dashboard.png" width="32%" alt="Version 3, Dashboard">
 
 | | Hero | Pain point |
 |---|---|---|
@@ -29,35 +33,35 @@ Only the hero and the pain-point block change. Everything below them is identica
 | **2 · Growth** | Your company grows. The chaos doesn’t. | To keep growing, you’d need a clone of yourself. Or Moriz. |
 | **3 · Dashboard** | One smart dashboard built to grow with your business | Money leaks through the small stuff: an unpaid invoice, a quote sent three days late, a forgotten document. |
 
-<img src="docs/version-1-order.png" width="32%" alt="Version 1, Order"> <img src="docs/version-2-growth.png" width="32%" alt="Version 2, Growth"> <img src="docs/version-3-dashboard.png" width="32%" alt="Version 3, Dashboard">
+**Two kinds of signal in one survey.** Each respondent first saw one random version on its own, the way a real visitor would:
 
-## How the test works
+1. **5-second test.** The hero disappears after 5 seconds. What does the company offer? What stuck?
+2. **Full page.** Free scroll, then: what interested you, where did you get bored, how likely are you to book a call (1–5)?
 
-Each respondent sees one version at random and goes through a ~10-minute survey:
+Then all three versions side by side: which is clearest, which grabs you, which problem would you most like solved. Asking separately about “clear” and “compelling” turned out to be the key to the result.
 
-1. **Screening.** Owner, team lead or neither, and which routine tasks their team does every week.
-2. **Scenario.** A short brief that puts them in an owner’s or manager’s shoes, so people outside the audience still answer from the right perspective.
-3. **5-second test.** The hero is shown for 5 seconds and disappears. Then: what does the company offer, what stuck, do you want to know more?
-4. **Full page.** They scroll at their own pace, then say what interested them, where they got bored and how likely they are to book a free review (1–5).
-5. **Side by side.** All three heroes and all three pain-point blocks together: which is clearest, which grabs them most, which situation they’d most like to solve.
-6. **Open feedback.** What to change first and what worked.
+**The right people, not just many people.** I recruited through founder and business-owner communities on Telegram and LinkedIn, and through the networks of Moriz’s founder and head of sales. Screening questions identified owners and team leads, and a short scenario put every respondent in an owner’s shoes before they saw the page.
 
-Steps 3 and 5 measure two different things on purpose: what a version communicates on its own, and how it ranks once people can compare.
+## Findings
 
-## What I found
+**About 80% chose “Dashboard” as the message that makes them want to buy.**
 
-**Version 3, “Dashboard”, won.**
+- **Clear isn’t the same as compelling.** Respondents found “Order” the easiest to understand. But understanding didn’t turn into wanting: “Dashboard” was the one they said motivated them to buy.
+- **Owners don’t need more worry.** Respondents called “Dashboard” more positive. Business owners already carry anxiety about their company, so a message about seeing and growing the business landed better than one built on pain and competition.
+## Decision
 
-- **Clear isn’t the same as convincing.** Respondents rated version 1, “Order”, the easiest to understand. But version 3 was the one they called appealing and the one that made them want to buy.
-- **Positive framing beat pain.** Respondents described version 3 as more positive. Owners already worry about their business, so a message about growth and control landed better than one that adds to the worry.
-- **Implication for positioning:** lead with what the owner gains, not with what goes wrong. Pain belongs further down the page, as proof, not in the first line.
+“Dashboard” became Moriz’s core message. It now leads the website and is used across marketing.
 
-## Tech
+## What’s next
+
+The natural next round is testing different wordings of the winning message within the same frame. We chose not to run it yet. With roughly 80% preferring one direction, the positioning question was answered, and at startup speed shipping a strong message mattered more than polishing it.
+
+## How it’s built
 
 Static HTML with inline CSS and JS, hosted on GitHub Pages. No build step.
 
-- The version is set with `?v=1`, `?v=2` or `?v=3`, otherwise it’s random and kept on reload.
-- `?by=` tags where a respondent came from, so each recruitment channel can be analysed separately.
+- `?v=1`, `?v=2` or `?v=3` sets the version, otherwise it’s random and kept on reload.
+- `?by=` tags the recruitment channel.
 - Answers go to a Google Form (`ENDPOINT` in `survey.html`). With `ENDPOINT` empty, the survey runs as a demo and shows answers on screen.
 
 Product screens use demo data. Contact forms on the landing pages don’t send anything.
