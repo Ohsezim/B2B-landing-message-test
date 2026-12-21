@@ -1,336 +1,469 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>Moriz — “Growth” landing page</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Moriz — “Growth” landing page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap">
 <style>
-/* Layout: single 1080px column, full-width section bands. moriz.ai palette: warm paper, near-black, red accent. */
 :root{
-  --bg:#FAF8F4; --surface:#ffffff; --soft:#F3F0EC; --fg:#1A1612; --muted:#6F6660; --line:#ECE5DE;
-  --accent:#FF3B30; --accent-ink:#ffffff; --accent-soft:#FFEDEA; --good:#299954; --me:#FFF2EC; --new:#1f6feb; --new-soft:#e3eeff;
-  --display:"Onest",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-  --body:"Onest",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --paper:#FAF8F4; --white:#ffffff; --sand:#F1ECE5; --ink:#1A1612; --mute:#6F6660; --line:#E6DED5;
+  --red:#FF3B30; --red-soft:#FFEDEA; --green:#23824A; --focus:#1f6feb;
+  --font:"Onest",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
 }
-:root{color-scheme:light}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55}
-.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-section{padding-block:72px;border-top:1px solid var(--line)}
-h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;letter-spacing:-.02em}
-h1{font-size:clamp(38px,6.2vw,68px);line-height:1.04;font-weight:800}
-.hero .btn{padding:11px 20px;font-size:14px}
-.hero .caption{font-size:12px}
-h2{font-size:clamp(26px,3.4vw,38px);line-height:1.12;font-weight:800}
-h3{font-size:18px;font-weight:700}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--font);-webkit-font-smoothing:antialiased}
+img{max-width:100%}
 p{margin:0}
-.acc{color:var(--accent)}
-.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.lead{color:var(--muted);font-size:18px;max-width:62ch}
-.stack{display:flex;flex-direction:column;gap:16px}
-.center{text-align:center;align-items:center}
-.btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
-.btn{border:0;border-radius:999px;padding:14px 24px;font:700 15px var(--body);cursor:pointer;text-decoration:none;display:inline-block}
-.btn-main{background:var(--accent);color:var(--accent-ink);box-shadow:0 8px 24px -10px var(--accent)}
-.btn:focus-visible,.tab:focus-visible,.seg button:focus-visible{outline:3px solid var(--new);outline-offset:2px}
-.caption{font-size:13px;color:var(--muted)}
-.banner{background:var(--fg);color:var(--bg);font-size:13px;text-align:center;padding-block:8px}
-.banner .wrap{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
-.tag-new{display:inline-block;align-self:flex-start;background:var(--new-soft);color:var(--new);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;padding-block:14px}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
-.navbar{display:flex;align-items:center;gap:20px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 8px 8px 18px}
-.logo{font-weight:800;display:flex;align-items:center;gap:8px}
-.logo i{width:22px;height:22px;border-radius:50%;background:var(--accent);display:inline-block}
-.navlinks{display:flex;gap:18px;font-size:14px;color:var(--muted);flex:1;flex-wrap:wrap}
-.navlinks a{color:inherit;text-decoration:none}
-.navbar .btn{padding:10px 18px;font-size:14px}
-@media (max-width:760px){.navlinks{display:none}.navbar{justify-content:space-between}}
-.hero{border-top:0;padding-block:48px 64px;background:radial-gradient(60% 50% at 50% 0%,var(--accent-soft),transparent 70%)}
-.mock{margin-top:40px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;text-align:left;box-shadow:0 30px 60px -40px rgba(60,20,10,.35)}
-.mock .hello{grid-column:1/-1;font-weight:800;font-size:18px}
-.card{background:var(--soft);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:6px;min-width:0}
-.card b{font-size:14px}.card span{font-size:13px;color:var(--muted)}
-.chip{align-self:flex-start;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
-@media (max-width:760px){.mock{grid-template-columns:1fr}}
-.logos{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
-.logos span{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px}
-.logos small{color:var(--muted);font-weight:500}
-.seg{display:inline-flex;align-self:flex-start;background:var(--soft);border-radius:999px;padding:4px;gap:4px}
-.seg button{border:0;background:transparent;border-radius:999px;padding:8px 16px;font:600 14px var(--body);color:var(--muted);cursor:pointer}
-.seg button[aria-pressed="true"]{background:var(--surface);color:var(--fg)}
-.week{margin-top:24px;display:flex;flex-direction:column;gap:8px}
-.row{display:grid;grid-template-columns:1fr 1.2fr auto;gap:16px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
-.row .t{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
-.row .t.bad{color:var(--muted)}.row .t.good{color:var(--accent)}
-@media (max-width:640px){.row{grid-template-columns:1fr}}
-.grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:28px}
-.grid4 .card{background:var(--surface);border:1px solid var(--line);padding:22px;gap:10px}
-.grid4 .card p{color:var(--muted)}
-@media (max-width:640px){.grid4{grid-template-columns:1fr}}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
-.tab{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;font:600 14px var(--body);cursor:pointer;color:var(--fg)}
-.tab[aria-selected="true"]{background:var(--fg);color:var(--bg)}
-.panel{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px}
-.panel ul{margin:12px 0 0;padding-left:20px;color:var(--muted)}
-.quote{font-size:clamp(22px,2.8vw,30px);font-weight:700;line-height:1.3;max-width:30ch}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
-.steps .card{background:var(--surface);border:1px solid var(--line)}
-.steps .n{font-weight:800;color:var(--accent)}
-.steps .card.human{background:var(--fg);border-color:var(--fg)}
-.steps .card.human .n{color:var(--accent)}
-.steps .card.human span{color:var(--bg)}
-.steps .who{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.steps .card.human .who{color:var(--bg);opacity:.7}
-@media (max-width:760px){.steps{grid-template-columns:1fr 1fr}}
-@media (max-width:460px){.steps{grid-template-columns:1fr}}
-.newblock{background:var(--soft)}
-.cmp{overflow-x:auto;margin-top:28px;border-radius:18px;border:1px solid var(--line);background:var(--surface);max-width:860px}
-.cmp table{border-collapse:collapse;width:100%;min-width:600px;font-size:14px;table-layout:fixed}
-.cmp th,.cmp td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
-.cmp thead th{font-size:13px;color:var(--muted);font-weight:700}
-.cmp tbody th{font-weight:700}
-.cmp thead th:first-child{width:28%}
-.cmp .me{background:var(--me);color:var(--fg);font-weight:700}
-.cmp thead .me{color:var(--fg);font-size:16px;font-weight:800;white-space:nowrap}
-.cmp thead .me::before{content:"";display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:-2px}
-.cmp tr:last-child th,.cmp tr:last-child td{border-bottom:0}
-.cmp .dots{display:inline-flex;gap:5px;vertical-align:middle;color:var(--muted)}
-.cmp .dots i{width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:.5}
-.cmp .dots i.on{background:currentColor;opacity:1}
-.cmp .me .dots{color:var(--fg)}
-.cmp .yes{color:var(--good);font-weight:800}
-.cmp .no{color:var(--muted)}
-.price{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px;align-items:stretch}
-.price .main .checks{gap:12px}
-.price .main > .btn{margin-top:auto}
-.price .flow li{padding-bottom:8px;margin-bottom:8px}
-.price .card{background:var(--surface);border:1px solid var(--line);padding:28px;gap:14px}
-.price .main{border:2px solid var(--accent)}
-@media (max-width:760px){.price{grid-template-columns:1fr}}
-.amount{font-size:40px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
-.amount small{font-size:16px;color:var(--muted);font-weight:600}
-.checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
-.checks li::before{content:"✓";color:var(--accent);font-weight:800;margin-right:8px}
-.flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0;counter-reset:f}
-.flow li{counter-increment:f;display:grid;grid-template-columns:28px 1fr;column-gap:12px;padding:0 0 10px;margin-bottom:10px;border-top:1px solid var(--line)}
-.flow li{border-top:0;border-bottom:1px solid var(--line)}
-.flow li:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
-.flow li::before{content:counter(f);grid-row:span 2;width:28px;height:28px;border-radius:50%;background:var(--soft);color:var(--muted);font-weight:700;font-size:13px;display:grid;place-items:center}
-.flow b{font-size:15px}
-.flow span{font-size:13px;color:var(--muted)}
+h1,h2,h3{margin:0;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.1;font-weight:800;max-width:22ch}
+h3{font-size:18px;line-height:1.3;font-weight:700;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+.lead{font-size:18px;color:var(--mute);max-width:58ch}
+.small{font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:12px;padding:15px 22px;font:700 15px var(--font);text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:#e8322a}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 
-form{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;margin-top:24px;width:100%;max-width:720px}
-input{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:14px 18px;font:500 15px var(--body);min-width:0}
-@media (max-width:640px){form{grid-template-columns:1fr}}
-details{border-bottom:1px solid var(--line);padding-block:16px}
-summary{font-weight:700;cursor:pointer}
-details p{color:var(--muted);margin-top:8px;max-width:70ch}
-footer{padding-block:32px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* draft banner */
+.banner{background:var(--ink);color:#d9d2ca;font-size:13px;padding:8px 0;text-align:center}
+.banner b{color:#fff;font-weight:600}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:rgba(250,248,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:32px;height:64px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:19px;letter-spacing:-.02em;text-decoration:none}
+.logo i{width:20px;height:20px;border-radius:50%;background:var(--red)}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;flex:1;font-size:14px;color:var(--mute)}
+.nav ul a{text-decoration:none}
+.nav ul a:hover{color:var(--ink)}
+.nav .btn{padding:10px 16px;font-size:14px;border-radius:10px}
+@media (max-width:820px){.nav ul{display:none}.nav{justify-content:space-between}}
+.nav .short{display:none}
+@media (max-width:520px){.nav .long{display:none}.nav .short{display:inline}}
+
+/* hero */
+.hero{padding:72px 0 88px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:56px;align-items:center}
+.hero h1{font-size:clamp(42px,5.6vw,72px);line-height:1;font-weight:800;letter-spacing:-.035em}
+.hero h1 span{display:block;color:var(--red)}
+.hero .lead{margin-top:24px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.hero .small{margin-top:14px}
+@media (max-width:960px){.hero-grid{grid-template-columns:1fr;gap:40px}.hero{padding:48px 0 64px}}
+
+/* app window mock */
+.app{background:var(--white);border:1px solid var(--line);border-radius:16px;box-shadow:0 40px 80px -48px rgba(70,30,10,.45),0 2px 0 rgba(0,0,0,.02);overflow:hidden;font-size:13px}
+.app-top{display:flex;justify-content:space-between;align-items:center;padding:11px 16px;border-bottom:1px solid var(--line);color:var(--mute);font-size:12px}
+.app-top b{color:var(--ink);font-weight:700}
+.app-body{display:grid;grid-template-columns:132px 1fr}
+.side{background:var(--paper);border-right:1px solid var(--line);padding:14px 10px;display:flex;flex-direction:column;gap:2px}
+.side span{padding:7px 10px;border-radius:8px;color:var(--mute);font-weight:500}
+.side span.on{background:var(--white);color:var(--ink);font-weight:700;box-shadow:0 0 0 1px var(--line)}
+.side em{font-style:normal;float:right;color:var(--red);font-weight:700}
+.main{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.hello{font-size:17px;font-weight:800;letter-spacing:-.02em}
+.item{display:grid;grid-template-columns:8px 1fr auto;gap:12px;align-items:start;padding:11px 12px;border:1px solid var(--line);border-radius:10px}
+.item .dot{width:8px;height:8px;border-radius:50%;background:var(--red);margin-top:6px}
+.item .dot.amber{background:#E59A1B}
+.item b{display:block;font-weight:600;line-height:1.35}
+.item small{color:var(--mute);font-size:12px}
+.item .act{font-size:12px;font-weight:700;color:var(--red);white-space:nowrap}
+.flowbar{margin-top:4px;padding:12px;border-radius:10px;background:var(--paper)}
+.flowbar .lbl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-bottom:8px}
+.bars{display:flex;height:10px;border-radius:5px;overflow:hidden;gap:2px}
+.bars i{display:block}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+.legend b{color:var(--ink)}
+.legend span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px;background:var(--c)}
+@media (max-width:560px){.app-body{grid-template-columns:1fr}.side{display:none}}
+
+/* tool strip */
+.tools{border-block:1px solid var(--line);padding:22px 0}
+.tools .wrap{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.tools p{font-size:14px;color:var(--mute)}
+.tools ul{display:flex;gap:28px;flex-wrap:wrap;list-style:none;margin:0;padding:0;font-weight:700;font-size:15px;color:#4a423c}
+.tools ul small{font-weight:500;color:var(--mute)}
+
+/* sections */
+section.s{padding:104px 0}
+.s-head{display:flex;flex-direction:column;gap:16px;margin-bottom:48px}
+@media (max-width:640px){section.s{padding:72px 0}}
+
+/* the ledger: before/after time */
+.ledger{border-top:2px solid var(--ink)}
+.ledger-h,.ledger-r{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.3fr) 190px;gap:24px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
+.ledger-h{padding:12px 0;font-size:13px;color:var(--mute);font-weight:600}
+.ledger-h span:last-child{text-align:right}
+.ledger-r .task{font-weight:700;font-size:17px;line-height:1.35}
+.ledger-r .how{color:var(--mute);font-size:15px}
+.ledger-r .how s{display:block;text-decoration:none;color:#9b918a;font-size:14px;margin-bottom:2px}
+.time{text-align:right;font-variant-numeric:tabular-nums;line-height:1.15}
+.time del{display:block;color:#a79d95;font-size:15px;font-weight:600;text-decoration-thickness:1.5px}
+.time ins{display:block;text-decoration:none;color:var(--red);font-size:24px;font-weight:800;letter-spacing:-.02em}
+.ledger-note{margin-top:18px}
+@media (max-width:720px){
+  .ledger-h{display:none}
+  .ledger-r{grid-template-columns:1fr auto;gap:8px 16px}
+  .ledger-r .task{grid-column:1/-1}
+  .time ins{font-size:20px}
+}
+
+/* features: ruled list, two columns */
+.feats{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}
+.feat{display:grid;grid-template-columns:36px 1fr;gap:16px;padding:28px 0;border-top:1px solid var(--line)}
+.feat svg{width:28px;height:28px;stroke:var(--red);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.feat p{color:var(--mute);margin-top:8px}
+@media (max-width:760px){.feats{grid-template-columns:1fr}}
+
+/* use cases */
+.uc{display:grid;grid-template-columns:260px 1fr;gap:0;border:1px solid var(--line);border-radius:16px;background:var(--white);overflow:hidden}
+.uc [role=tablist]{display:flex;flex-direction:column;border-right:1px solid var(--line);background:var(--paper)}
+.uc [role=tab]{all:unset;cursor:pointer;padding:18px 22px;font-weight:600;color:var(--mute);border-bottom:1px solid var(--line)}
+.uc [role=tab][aria-selected=true]{background:var(--white);color:var(--ink);box-shadow:inset 3px 0 0 var(--red)}
+.uc [role=tab]:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
+.uc-panel{padding:32px 36px;display:flex;flex-direction:column;gap:16px}
+.uc-panel h3{font-size:22px;max-width:26ch}
+.uc-panel ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;color:#4a423c}
+.uc-panel li{padding-left:22px;position:relative}
+.uc-panel li::before{content:"";position:absolute;left:0;top:9px;width:10px;height:2px;background:var(--red)}
+.uc-panel .btn{align-self:flex-start;margin-top:8px}
+@media (max-width:760px){.uc{grid-template-columns:1fr}.uc [role=tablist]{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}.uc [role=tab]{border-bottom:0;white-space:nowrap;padding:14px 18px}.uc [role=tab][aria-selected=true]{box-shadow:inset 0 -3px 0 var(--red)}.uc-panel{padding:24px}}
+
+/* quote */
+.quote{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;max-width:920px}
+.avatar{width:64px;height:64px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:800;font-size:20px}
+.quote blockquote{margin:0;font-size:clamp(24px,3vw,34px);line-height:1.25;font-weight:700;letter-spacing:-.02em}
+.quote figcaption{margin-top:18px;color:var(--mute)}
+.quote figcaption b{color:var(--ink)}
+
+/* dark: steps */
+.dark{background:var(--ink);color:#F4EFE9}
+.dark .lead{color:#b9b0a8}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+.steps li{counter-increment:s;padding:28px 24px 28px 0;border-top:1px solid #3a332d;display:flex;flex-direction:column;gap:10px}
+.steps li + li{padding-left:24px;border-left:1px solid #3a332d}
+.steps li::before{content:counter(s);font-size:44px;font-weight:800;line-height:1;color:#5a514a;letter-spacing:-.03em}
+.steps .who{font-size:13px;color:#9d948c}
+.steps b{font-size:18px}
+.steps p{color:#c9c0b8}
+.steps li.you{border-top-color:var(--red)}
+.steps li.you::before{color:var(--red)}
+.steps li.you .who{color:var(--red)}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}.steps li:nth-child(3){padding-left:0;border-left:0}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}.steps li + li{padding-left:0;border-left:0}}
+
+/* comparison */
+.cmp{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--white)}
+.cmp table{border-collapse:collapse;width:100%;min-width:680px;font-size:15px;table-layout:fixed}
+.cmp th,.cmp td{padding:16px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.cmp thead th{font-size:13px;color:var(--mute);font-weight:600}
+.cmp tbody th{font-weight:600}
+.cmp thead th:first-child{width:26%}
+.cmp .me{background:#FFF6F3;font-weight:700}
+.cmp thead .me{color:var(--ink);font-size:16px;font-weight:800}
+.cmp tr:last-child>*{border-bottom:0}
+.y{color:var(--green);font-weight:800}
+.n{color:#b3aaa2}
+
+/* trust */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;border-top:1px solid var(--line);padding-top:28px}
+.trust p{color:var(--mute);margin-top:6px;font-size:15px}
+@media (max-width:860px){.trust{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.trust{grid-template-columns:1fr}}
+
+/* onboarding: real sequence */
+.onb{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:o}
+.onb li{counter-increment:o;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.onb li::before{content:counter(o);width:28px;height:28px;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-weight:700;font-size:13px;color:var(--mute)}
+.onb p{color:var(--mute);font-size:15px}
+@media (max-width:860px){.onb{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.onb{grid-template-columns:1fr}}
+
+/* pricing */
+.sand{background:var(--sand)}
+.price{display:grid;grid-template-columns:1.1fr 1fr;gap:20px}
+.plan{background:var(--white);border-radius:18px;padding:36px;display:flex;flex-direction:column;gap:20px;box-shadow:0 0 0 2px var(--ink)}
+.amount{font-size:60px;font-weight:800;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.amount small{font-size:17px;font-weight:600;color:var(--mute);letter-spacing:0}
+.checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.checks li{padding-left:28px;position:relative}
+.checks li::before{content:"";position:absolute;left:2px;top:6px;width:12px;height:7px;border-left:2.5px solid var(--red);border-bottom:2.5px solid var(--red);transform:rotate(-45deg)}
+.plan .btn{align-self:flex-start;margin-top:auto}
+.try{padding:36px;border-radius:18px;border:1px dashed #cbbfb3;display:flex;flex-direction:column;gap:16px}
+.try ol{margin:4px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:12px}
+.try ol li::marker{font-weight:700;color:var(--mute)}
+.try ol span{display:block;color:var(--mute);font-size:14px}
+@media (max-width:820px){.price{grid-template-columns:1fr}}
+
+/* final cta */
+.final{background:var(--ink);color:#fff;border-radius:24px;padding:64px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.final h2{color:#fff}
+.final .lead{color:#b9b0a8;margin-top:16px}
+form{display:flex;flex-direction:column;gap:12px}
+input{border:1px solid #4a423c;background:#25201b;color:#fff;border-radius:12px;padding:16px 18px;font:500 16px var(--font);min-width:0}
+input::placeholder{color:#8f867e}
+form .btn{width:100%}
+form .small{color:#9d948c}
+@media (max-width:860px){.final{grid-template-columns:1fr;padding:40px 28px}}
+
+/* faq */
+.faq{max-width:780px}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+summary{font-weight:700;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:500;font-size:24px;line-height:1;color:var(--mute)}
+details[open] summary::after{content:"−"}
+details p{color:var(--mute);margin-top:12px;max-width:65ch}
+
+footer{border-top:1px solid var(--line);padding:32px 0 48px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer .logo{font-size:16px;color:var(--ink)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+</head>
+<body>
 
-<div class="banner"><div class="wrap"><b>Moriz draft · landing page 2 of 3 — “Growth”</b><span>Only the hero section and the pain-point block differ.</span></div></div>
+<div class="banner"><b>Draft, version 2 of 3: “Growth”.</b> Only the hero and the pain-point block differ between versions.</div>
 
-<nav><div class="wrap"><div class="navbar">
-  <span class="logo"><i></i>Moriz</span>
-  <div class="navlinks"><a href="#how">How it works</a><a href="#compare">Comparison</a><a href="#price">Pricing</a><a href="#faq">FAQ</a></div>
-  <a class="btn btn-main" href="#form">Get a free process review</a>
-</div></div></nav>
+<header><div class="wrap nav">
+  <a class="logo" href="#top"><i></i>Moriz</a>
+  <ul><li><a href="#how">How it works</a></li><li><a href="#compare">Comparison</a></li><li><a href="#price">Pricing</a></li><li><a href="#faq">FAQ</a></li></ul>
+  <a class="btn btn-red" href="#form"><span class="long">Book a free workflow review</span><span class="short">Book a review</span></a>
+</div></header>
 
-<section class="hero"><div class="wrap stack center">
-  <p class="eyebrow">AI agent for business operations</p>
-  <h1>Your company grows. <span class="acc">The chaos doesn’t.</span></h1>
-  <p class="lead">An AI agent pulls data from the tools you already use and shows where your business is leaking time and money — no manual data entry.</p>
-  <div class="btns"><a class="btn btn-main" href="#form">Get a free process review</a></div>
-  <p class="caption">You’ll leave with a plan: what to automate first</p>
-  <div class="mock" aria-label="Example of a morning dashboard">
-    <div class="hello">Good morning, Elena</div>
-    <div class="card"><span class="chip">Promise</span><b>Aigerim promised to send the reconciliation statement by Friday</b><span>Today is Thursday · from the email of 21.10</span></div>
-    <div class="card"><span class="chip">Client waiting</span><b>Altyn LLP has been waiting 3 days for a quote</b><span>Draft ready, needs your review</span></div>
-    <div class="card"><span class="chip">Money</span><b>Invoice for 1.2M ₸ unpaid for 12 days</b><span>Source: amoCRM, today 09:12</span></div>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <h1>Your company grows. <span>The chaos doesn’t.</span></h1>
+    <p class="lead">An AI agent pulls data from the tools you already use and shows where your business is leaking time and money. No manual data entry.</p>
+    <div class="hero-cta">
+      <a class="btn btn-red" href="#form">Book a free workflow review</a>
+      <a class="btn btn-ghost" href="#how">See how it works</a>
+    </div>
+    <p class="small">You’ll leave with a plan for what to automate first. Free, about 30 minutes.</p>
+  </div>
+
+  <div class="app" role="img" aria-label="Example of the Moriz morning screen with three items that need attention and a breakdown of money in flight">
+    <div class="app-top"><b>Moriz</b><span>Thursday, 09:12</span><span>Demo data</span></div>
+    <div class="app-body">
+      <div class="side" aria-hidden="true"><span class="on">Today <em>3</em></span><span>Clients</span><span>Money</span><span>Team</span><span>Ask Moriz</span></div>
+      <div class="main">
+        <div class="hello">Good morning, Elena</div>
+        <div class="item"><i class="dot"></i><div><b>Altyn LLP has been waiting 3 days for a quote</b><small>Draft is ready for your review</small></div><span class="act">Review</span></div>
+        <div class="item"><i class="dot amber"></i><div><b>Aigerim promised the client a reconciliation by Friday</b><small>Found in an email from 21.10</small></div><span class="act">Remind</span></div>
+        <div class="item"><i class="dot"></i><div><b>Invoice for $2,600 unpaid for 12 days</b><small>From amoCRM, no activity since</small></div><span class="act">Follow up</span></div>
+        <div class="flowbar">
+          <div class="lbl"><span>Money in flight this month</span><span>$23,100</span></div>
+          <div class="bars"><i style="flex:84;background:#cfc5bb"></i><i style="flex:121;background:#1A1612"></i><i style="flex:26;background:#FF3B30"></i></div>
+          <div class="legend"><span style="--c:#cfc5bb">Quotes sent <b>$8,400</b></span><span style="--c:#1A1612">Invoiced <b>$12,100</b></span><span style="--c:#FF3B30">Overdue <b>$2,600</b></span></div>
+        </div>
+      </div>
+    </div>
   </div>
 </div></section>
 
-<section><div class="wrap stack center">
-  <p class="caption">Connects to the tools you already use</p>
-  <div class="logos"><span>amoCRM</span><span>1C <small>via export</small></span><span>MoySklad</span><span>Google Sheets</span><span>Excel</span><span>Email</span><span>Telegram</span></div>
-</div></section>
+<div class="tools"><div class="wrap">
+  <p>Works on top of what you already use:</p>
+  <ul><li>amoCRM</li><li>Bitrix24</li><li>1C <small>via export</small></li><li>MoySklad</li><li>Google Sheets</li><li>Excel</li><li>Email</li><li>Telegram</li></ul>
+</div></div>
 
-<section><div class="wrap">
-  <div class="stack">
-    <h2>To keep growing, you’d need a clone of yourself. <span class="acc">Or Moriz</span></h2>
-    <p class="lead">Here are tasks every company deals with — and how long they take with Moriz.</p>
-    <div class="seg" role="group" aria-label="Week"><button id="w-now" type="button" aria-pressed="true">Today</button><button id="w-moriz" type="button" aria-pressed="false">With Moriz</button></div>
+<section class="s"><div class="wrap">
+  <div class="s-head">
+    <h2>To keep growing, you’d need a clone of yourself. Or Moriz.</h2>
+    <p class="lead">Six jobs every company does each week, and how long they take today compared with Moriz.</p>
   </div>
-  <div class="week" id="week"></div>
-  <p class="caption" style="margin-top:12px">Skip the “how’s it going?” meeting. The answer is already on one screen · Tasks and figures from interviews with business owners, September 2026</p>
-</div></section>
-
-<section><div class="wrap">
-  <div class="stack">
-    <h2>How it <span class="acc">works</span></h2>
-    <p class="lead">Four things Moriz does every day while your team works as usual.</p>
+  <div class="ledger" role="table" aria-label="Time spent on routine tasks today and with Moriz">
+    <div class="ledger-h" role="row"><span role="columnheader">Task</span><span role="columnheader">How it gets done</span><span role="columnheader">Time</span></div>
+    <div class="ledger-r" role="row"><span class="task" role="cell">Remember the client promised a statement by Friday</span><span class="how" role="cell"><s>The promise stays buried in an email thread</s>Moriz finds it and sends a reminder</span><span class="time" role="cell"><del>noticed Monday</del><ins>on Thursday</ins></span></div>
+    <div class="ledger-r" role="row"><span class="task" role="cell">Check which of 104 clients have sent documents</span><span class="how" role="cell"><s>Going through a spreadsheet by hand</s>Moriz lists the 7 who haven’t</span><span class="time" role="cell"><del>3 hours</del><ins>2 min</ins></span></div>
+    <div class="ledger-r" role="row"><span class="task" role="cell">Chase an invoice that’s gone unpaid</span><span class="how" role="cell"><s>Nobody reminds anyone</s>Flagged with a task ready to go</span><span class="time" role="cell"><del>24 days</del><ins>same day</ins></span></div>
+    <div class="ledger-r" role="row"><span class="task" role="cell">Put together a quote for a new inquiry</span><span class="how" role="cell"><s>Written from scratch</s>A draft from your price list, ready to review</span><span class="time" role="cell"><del>half a day</del><ins>15 min</ins></span></div>
+    <div class="ledger-r" role="row"><span class="task" role="cell">Check the specs in a tender bid</span><span class="how" role="cell"><s>Checked by eye, one mistake means rejection</s>Checked against the spec, mismatches flagged</span><span class="time" role="cell"><del>after rejection</del><ins>before you submit</ins></span></div>
+    <div class="ledger-r" role="row"><span class="task" role="cell">Log calls and emails in the CRM</span><span class="how" role="cell"><s>Nobody has time, so it doesn’t happen</s>Moriz pulls it from email and chats</span><span class="time" role="cell"><del>never</del><ins>automatic</ins></span></div>
   </div>
-  <div class="grid4">
-    <div class="card"><h3>Remembers who promised what</h3><p>Finds agreements in correspondence and deals: who promised the client what, and by when. Reminds you in advance — no manually created tasks.</p></div>
-    <div class="card"><h3>Answers plain questions</h3><p>Ask: “Why is revenue below plan?” The answer comes with links to the deals and documents it was built from.</p></div>
-    <div class="card"><h3>Drafts the paperwork</h3><p>Quotes, reconciliations, client reminders: prices from your price list, terms from the contract. You review and send.</p></div>
-    <div class="card"><h3>Spots repeat work</h3><p>Someone reminds clients about documents every week? After about a month of work, Moriz notices it and suggests a rule — no builder or developer needed.</p></div>
+  <p class="small ledger-note">Tasks and figures come from interviews with business owners, September 2026.</p>
+</div></section>
+
+<section class="s" id="how" style="padding-top:0"><div class="wrap">
+  <div class="s-head">
+    <h2>What Moriz does while your team works as usual</h2>
   </div>
-</div></section>
-
-<section><div class="wrap">
-  <h2>Where does it hurt? <span class="acc">We’ll start there</span></h2>
-  <div class="tabs" role="tablist">
-    <button class="tab" role="tab" type="button" aria-selected="true" data-t="0">Accounting</button>
-    <button class="tab" role="tab" type="button" aria-selected="false" data-t="1">Tenders</button>
-    <button class="tab" role="tab" type="button" aria-selected="false" data-t="2">Sales</button>
-    <button class="tab" role="tab" type="button" aria-selected="false" data-t="3">Other industry</button>
-  </div>
-  <div class="panel" id="panel"></div>
-</div></section>
-
-<section><div class="wrap stack">
-  <p class="quote">“I know where we stand on money and tasks — without chasing anyone on the team”</p>
-  <p class="caption">Anna Shamalova · owner of an accounting firm, 104 clients · published with consent</p>
-</div></section>
-
-<section id="how"><div class="wrap">
-  <h2>Four steps. <span class="acc">Moriz does three of them</span></h2>
-  <div class="steps">
-    <div class="card"><span class="who">Moriz</span><span class="n">Metric</span><span>The dashboard shows the deviation from plan — with the formula and update time</span></div>
-    <div class="card"><span class="who">Moriz</span><span class="n">Cause</span><span>Moriz shows which deals moved the number — with a link to each</span></div>
-    <div class="card"><span class="who">Moriz</span><span class="n">Assignment</span><span>Prepares tasks for the team and draft emails</span></div>
-    <div class="card human"><span class="who">You</span><span class="n">Review</span><span>You look it over and say “yes”. Only then do tasks go to the team</span></div>
+  <div class="feats">
+    <div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 10h8"/></svg><div><h3>Remembers who promised what</h3><p>Finds agreements in emails, chats and deals: who promised the client what, and by when. Reminds you before the deadline, with no tasks to set up by hand.</p></div></div>
+    <div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><div><h3>Answers plain questions</h3><p>Ask “Why is revenue below plan?” and get an answer with links to the deals and documents behind it.</p></div></div>
+    <div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg><div><h3>Drafts the paperwork</h3><p>Quotes, reconciliations and client reminders, with prices from your price list and terms from the contract. You review and send.</p></div></div>
+    <div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><div><h3>Spots repeat work</h3><p>Someone reminds clients about documents every week? After about a month, Moriz notices and suggests a rule. No builder or developer needed.</p></div></div>
   </div>
 </div></section>
 
-<section id="compare" class="newblock"><div class="wrap">
-  <div class="stack">
-    <h2>Your CRM only knows what someone typed in. <span class="acc">Moriz catches what nobody did</span></h2>
+<section class="s sand"><div class="wrap">
+  <div class="s-head">
+    <h2>Where does it hurt? We’ll start there</h2>
+  </div>
+  <div class="uc">
+    <div role="tablist" aria-label="Use cases">
+      <button role="tab" aria-selected="true" aria-controls="uc-panel" data-t="0">Accounting</button>
+      <button role="tab" aria-selected="false" aria-controls="uc-panel" data-t="1" tabindex="-1">Tenders</button>
+      <button role="tab" aria-selected="false" aria-controls="uc-panel" data-t="2" tabindex="-1">Sales</button>
+      <button role="tab" aria-selected="false" aria-controls="uc-panel" data-t="3" tabindex="-1">Something else</button>
+    </div>
+    <div class="uc-panel" id="uc-panel" role="tabpanel"></div>
+  </div>
+</div></section>
+
+<section class="s"><div class="wrap">
+  <figure class="quote" style="margin:0">
+    <div class="avatar" aria-hidden="true">AS</div>
+    <div>
+      <blockquote>“I know where we stand on money and tasks without chasing anyone on the team.”</blockquote>
+      <figcaption><b>Anna Shamalova</b>, owner of an accounting firm with 104 clients. Published with consent.</figcaption>
+    </div>
+  </figure>
+</div></section>
+
+<section class="s dark"><div class="wrap">
+  <div class="s-head">
+    <h2 style="color:#fff">Four steps. Moriz does three of them</h2>
+    <p class="lead">From a number that’s off to a task on someone’s list. You only step in at the end.</p>
+  </div>
+  <ol class="steps">
+    <li><span class="who">Moriz</span><b>Spots the gap</b><p>The dashboard shows where a number drifts from plan, with the formula and when it was last updated.</p></li>
+    <li><span class="who">Moriz</span><b>Finds the cause</b><p>Shows which deals moved the number, with a link to each one.</p></li>
+    <li><span class="who">Moriz</span><b>Prepares the fix</b><p>Drafts tasks for the team and the emails that go with them.</p></li>
+    <li class="you"><span class="who">You</span><b>Say “yes”</b><p>You look it over and approve. Only then do the tasks reach your team.</p></li>
+  </ol>
+</div></section>
+
+<section class="s" id="compare"><div class="wrap">
+  <div class="s-head">
+    <h2>Your CRM only knows what someone typed in. Moriz catches what nobody did</h2>
     <p class="lead">Moriz sits on top of the spreadsheets, chats and CRM you already use and pieces together the full picture on its own.</p>
   </div>
-  <div class="cmp" role="region" aria-label="Comparison" tabindex="0">
+  <div class="cmp" role="region" aria-label="Comparison of Moriz with other tools" tabindex="0">
     <table>
-      <thead><tr><th></th><th>Spreadsheets and messengers</th><th>AI chat like ChatGPT</th><th>CRM</th><th class="me">Moriz</th></tr></thead>
+      <thead><tr><th scope="col"><span class="small">Compared</span></th><th scope="col">Spreadsheets and messengers</th><th scope="col">AI chat like ChatGPT</th><th scope="col">CRM</th><th scope="col" class="me">Moriz</th></tr></thead>
       <tbody>
-        <tr><th>Who enters the data</th><td>Team</td><td>You</td><td>Managers</td><td class="me">Moriz itself</td></tr>
-        <tr><th>Does it for you</th><td><span class="dots" aria-label="1 of 5"><i class="on"></i><i></i><i></i><i></i><i></i></span></td><td><span class="dots" aria-label="2 of 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></td><td><span class="dots" aria-label="2 of 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></td><td class="me"><span class="dots" aria-label="5 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td></tr>
-        <tr><th>Remembers agreements from chats</th><td class="no">✗</td><td class="no">✗</td><td class="no">✗</td><td class="me"><span class="yes">✓</span></td></tr>
-        <tr><th>Summary without you asking</th><td class="no">✗</td><td class="no">✗</td><td class="no">✗</td><td class="me"><span class="yes">✓</span></td></tr>
-        <tr><th>Visible to the whole team</th><td><span class="yes">✓</span></td><td class="no">✗</td><td><span class="yes">✓</span></td><td class="me"><span class="yes">✓</span></td></tr>
-        <tr><th>Pricing</th><td>Team hours</td><td>Subscription + your time</td><td>Licenses and customization</td><td class="me">One subscription</td></tr>
-        <tr><th>Fits when</th><td>Few clients and deals</td><td>You need to write or calculate something</td><td>You have time to keep records</td><td class="me">You have no time for any of this</td></tr>
+        <tr><th scope="row">Who enters the data</th><td>Your team</td><td>You</td><td>Managers</td><td class="me">Moriz itself</td></tr>
+        <tr><th scope="row">Remembers agreements from chats</th><td class="n">No</td><td class="n">No</td><td class="n">No</td><td class="me"><span class="y">Yes</span></td></tr>
+        <tr><th scope="row">Sends a summary without being asked</th><td class="n">No</td><td class="n">No</td><td class="n">No</td><td class="me"><span class="y">Yes</span></td></tr>
+        <tr><th scope="row">Visible to the whole team</th><td><span class="y">Yes</span></td><td class="n">No</td><td><span class="y">Yes</span></td><td class="me"><span class="y">Yes</span></td></tr>
+        <tr><th scope="row">What you pay</th><td>Team hours</td><td>Subscription plus your time</td><td>Licenses and customization</td><td class="me">One subscription</td></tr>
+        <tr><th scope="row">Good fit when</th><td>You have few clients and deals</td><td>You need to write or calculate something</td><td>You have time to keep records</td><td class="me">You have no time for any of this</td></tr>
       </tbody>
     </table>
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <h2>Nothing goes out <span class="acc">without your “yes”</span></h2>
-  <p class="lead" style="margin-top:12px">You set the rules. Access is role-based. Every action is logged.</p>
-  <div class="grid4">
-    <div class="card"><h3>Works without VPN</h3><p>Opens in the browser and on mobile</p></div>
-    <div class="card"><h3>Data on Moriz servers</h3><p>Daily backups</p></div>
-    <div class="card"><h3>Role-based access</h3><p>Everyone sees only what their role allows</p></div>
-    <div class="card"><h3>Passwords hidden</h3><p>Moriz doesn’t see or use logins and passwords from files and correspondence</p></div>
+<section class="s" style="padding-top:0"><div class="wrap">
+  <div class="s-head">
+    <h2>Nothing goes out without your “yes”</h2>
+    <p class="lead">You set the rules. Access is role-based, and every action is logged.</p>
+  </div>
+  <div class="trust">
+    <div><h3>No VPN needed</h3><p>Works in the browser and on your phone.</p></div>
+    <div><h3>Backed up daily</h3><p>Your data is stored on Moriz servers.</p></div>
+    <div><h3>Role-based access</h3><p>Everyone sees only what their role allows.</p></div>
+    <div><h3>Passwords stay hidden</h3><p>Moriz doesn’t read or use logins and passwords found in files or chats.</p></div>
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <h2>One call. <span class="acc">We handle the rest</span></h2>
-  <p class="lead" style="margin-top:12px">Give us 30 minutes. We’ll take care of integration and setup.</p>
-  <div class="steps">
-    <div class="card"><span class="n">Review, 30 minutes</span><span>We find out where you get your numbers from and where time gets lost</span></div>
-    <div class="card"><span class="n">Dashboard on your data</span><span>We build it from an export — even before connecting systems</span></div>
-    <div class="card"><span class="n">Connection</span><span>We connect systems, agree on formulas and access rights</span></div>
-    <div class="card"><span class="n">Team at work</span><span>Your team works from one screen. Need a change later? Just ask in chat</span></div>
+<section class="s sand"><div class="wrap">
+  <div class="s-head">
+    <h2>One call. We handle the rest</h2>
+    <p class="lead">Give us 30 minutes. We take care of integration and setup.</p>
   </div>
+  <ol class="onb">
+    <li><h3>Workflow review</h3><p>30 minutes to find where your numbers come from and where time gets lost.</p></li>
+    <li><h3>Dashboard on your data</h3><p>We build it from an export, before connecting anything.</p></li>
+    <li><h3>Connection</h3><p>We connect your systems and agree on formulas and access rights.</p></li>
+    <li><h3>Your team at work</h3><p>Everyone works from one screen. Need a change later? Ask in chat.</p></li>
+  </ol>
 </div></section>
 
-<section id="price" class="newblock"><div class="wrap">
-  <div class="stack">
-    <h2>One subscription. <span class="acc">Everything included</span></h2>
-    <p class="lead">No paid add-ons. No extra licenses.</p>
+<section class="s" id="price"><div class="wrap">
+  <div class="s-head">
+    <h2>One subscription. Everything included</h2>
+    <p class="lead">No paid add-ons and no extra licenses.</p>
   </div>
   <div class="price">
-    <div class="card main">
-      <span class="caption">Subscription</span>
-      <div class="amount">from&nbsp;41&#8239;900&nbsp;₸ <small>per month</small></div>
+    <div class="plan">
+      <div class="amount">$89 <small>/ month, starting price</small></div>
       <ul class="checks">
         <li>Smart dashboard and AI agent</li>
-        <li>Connecting your systems — free</li>
-        <li>Configuration for your process — done by us</li>
-        <li>No extra fees for modules</li>
+        <li>Free connection to your systems</li>
+        <li>Set up for your workflow by our team</li>
+        <li>No fees for extra modules</li>
         <li>No minimum number of users</li>
       </ul>
-      <a class="btn btn-main" href="#form" style="align-self:flex-start">Calculate the cost</a>
+      <a class="btn btn-red" href="#form">Get a price for your team</a>
     </div>
-    <div class="card">
-      <span class="caption">Before you buy</span>
-      <h3>Dashboard on your export</h3>
-      <p class="lead" style="font-size:16px">We’ll build it from an export of your systems and show it to you before you pay.</p>
-      <ol class="flow">
-        <li><b>Process review</b><span>Free, about 30 minutes</span></li>
-        <li><b>Dashboard on your data</b><span>We build it from an export</span></li>
-        <li><b>Purchase decision</b><span>Once you’ve seen the result</span></li>
+    <div class="try">
+      <h3>See it on your data before you pay</h3>
+      <p class="lead" style="font-size:16px">We build a dashboard from an export of your systems and show it to you first.</p>
+      <ol>
+        <li><b>Workflow review</b><span>Free, about 30 minutes</span></li>
+        <li><b>Dashboard on your data</b><span>Built from your export</span></li>
+        <li><b>You decide</b><span>Once you’ve seen the result</span></li>
       </ol>
     </div>
   </div>
 </div></section>
 
-<section id="form"><div class="wrap stack center">
-  <h2>Made it to the bottom? <span class="acc">Let’s talk</span></h2>
-  <p class="lead">Tell us where things slip through the cracks, and we’ll map your processes in 30 minutes. Free.</p>
-  <form id="lead">
-    <input id="f-name" placeholder="Name" aria-label="Name">
-    <input id="f-contact" placeholder="Phone or Telegram" aria-label="Phone or Telegram">
-    <button class="btn btn-main" type="submit">Get a free process review</button>
-  </form>
-  <p class="caption" id="f-note">We’ll reply within one business day. One message, no spam</p>
-</div></section>
-
-<section id="faq"><div class="wrap">
-  <h2>Frequently asked questions</h2>
-  <div style="margin-top:16px">
-    <details><summary>How much does Moriz cost?</summary><p>Subscription from&nbsp;41&#8239;900&nbsp;₸ per month. Connection is free, with no extra fees for modules and no minimum number of users.</p></details>
-    <details><summary>What if employees don’t fill in the CRM?</summary><p>Moriz gathers data from email, correspondence and spreadsheets, so the picture doesn’t depend on what was entered manually.</p></details>
-    <details><summary>Do I need to replace my CRM or 1C?</summary><p>No. Moriz works on top of the systems the company already has. 1C — via exports.</p></details>
-    <details><summary>Can I try it before buying?</summary><p>Yes: we’ll build a dashboard on your export and show it to you before you pay.</p></details>
+<section class="s" id="form" style="padding-top:0"><div class="wrap">
+  <div class="final">
+    <div>
+      <h2>Tell us where things slip through the cracks</h2>
+      <p class="lead">We’ll map your workflow in 30 minutes and show you what Moriz would take off your plate. Free.</p>
+    </div>
+    <form id="lead">
+      <input id="f-name" placeholder="Name" aria-label="Name" autocomplete="name">
+      <input id="f-contact" placeholder="Phone or Telegram" aria-label="Phone or Telegram">
+      <button class="btn btn-red" type="submit">Book a free workflow review</button>
+      <p class="small" id="f-note">We’ll reply within one business day. One message, no spam.</p>
+    </form>
   </div>
 </div></section>
-<footer><div class="wrap">Moriz · “Growth” landing page · draft for discussion, 29.10.2026</div></footer>
+
+<section class="s" id="faq" style="padding-top:0"><div class="wrap"><div class="faq">
+  <h2 style="margin-bottom:16px">Questions</h2>
+  <details><summary>How much does Moriz cost?</summary><p>Plans start at $89 per month. Connecting your systems is free, there are no fees for extra modules and no minimum number of users.</p></details>
+  <details><summary>What if my team doesn’t fill in the CRM?</summary><p>Moriz gathers data from email, chats and spreadsheets, so the picture doesn’t depend on what someone entered by hand.</p></details>
+  <details><summary>Do I need to replace my CRM or 1C?</summary><p>No. Moriz works on top of the systems you already have. 1C connects via exports.</p></details>
+  <details><summary>Can I try it before buying?</summary><p>Yes. We build a dashboard on your export and show it to you before you pay.</p></details>
+</div></div></section>
+</main>
+
+<footer><div class="wrap"><span class="logo"><i style="width:14px;height:14px;border-radius:50%;background:var(--red);display:inline-block"></i>Moriz</span><span>“Growth” landing page, draft for discussion</span></div></footer>
 
 <script>
-const rows={
-  now:[["Remember that the client promised to send the statement by Friday","The promise stayed buried in correspondence","remembered on Monday"],
-       ["Check which of 104 clients have sent documents","Manually, using a spreadsheet","3 h"],
-       ["Remember an invoice that has been unpaid for 24 days","Nobody reminded anyone","after 24 days"],
-       ["Put together a quote for a new inquiry","From scratch","half a day"],
-       ["Check the specs in a tender bid","By eye","one mistake — rejection"],
-       ["Log calls and emails in the CRM","No time","not logged"]],
-  moriz:[["Remember that the client promised to send the statement by Friday","Moriz found the promise in an email and sent a reminder","on Thursday"],
-       ["Check which of 104 clients have sent documents","Moriz compiled a list: 7 haven’t sent","2 minutes"],
-       ["Remember an invoice that has been unpaid for 24 days","Invoice in the “no activity” list, task ready","same day"],
-       ["Put together a quote for a new inquiry","Template-based draft awaiting review","15 minutes"],
-       ["Check the specs in a tender bid","Checked against the spec, 2 discrepancies flagged","before submission"],
-       ["Log calls and emails in the CRM","Moriz gathered the data from email and chats","automatically"]]
-};
-const week=document.getElementById('week');
-function renderWeek(k){week.innerHTML=rows[k].map(r=>`<div class="row"><b>${r[0]}</b><span style="color:var(--muted)">${r[1]}</span><span class="t ${k==='now'?'bad':'good'}">${r[2]}</span></div>`).join('');
-  document.getElementById('w-now').setAttribute('aria-pressed',k==='now');document.getElementById('w-moriz').setAttribute('aria-pressed',k==='moriz');}
-document.getElementById('w-now').onclick=()=>renderWeek('now');
-document.getElementById('w-moriz').onclick=()=>renderWeek('moriz');
-renderWeek('now');
 const panels=[
-  ["See who hasn’t sent documents 5 days before the deadline",["Reports and tax authority requests for each client — with advance reminders","Workload and net revenue for each accountant","See which clients have outgrown their plan — time to revisit the price","1C data — from exports"]],
-  ["Discrepancies with the spec — visible before you submit the bid",["Specs checked against the requirements before submission","Procedure deadlines on one screen","See where your review is needed"]],
-  ["A quote in 15 minutes — managers spend their time on clients",["See where money gets stuck, from quote to payment","Invoices with no activity — listed with the person responsible","Draft quote based on your price list"]],
-  ["An example for your process — in a 30-minute review",["Tell us what repeats every week","We’ll build an example on your export"]]
+  ["See who hasn’t sent documents five days before the deadline",["Reports and tax office requests for every client, with reminders in advance","Workload and net revenue for each accountant","Clients who have outgrown their plan, so you know when to revisit the price","1C data, from exports"]],
+  ["Catch mismatches with the spec before you submit a bid",["Every spec checked against the tender requirements","All procedure deadlines on one screen","A clear list of what needs your review"]],
+  ["A quote in 15 minutes, so managers can spend their time on clients",["See where money gets stuck, from quote to payment","Invoices with no activity, each with an owner","Draft quotes based on your price list"]],
+  ["We’ll show you an example built around your workflow",["Tell us what your team repeats every week","We’ll build an example from your export in the 30-minute review"]]
 ];
-const panel=document.getElementById('panel');
-function renderTab(i){panel.innerHTML=`<h3>${panels[i][0]}</h3><ul>${panels[i][1].map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn btn-main" style="margin-top:16px" href="#form">Get a free process review →</a>`;
-  document.querySelectorAll('.tab').forEach((t,j)=>t.setAttribute('aria-selected',j===i));}
-document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>renderTab(+t.dataset.t));
-renderTab(0);
-document.getElementById('lead').addEventListener('submit',e=>{e.preventDefault();document.getElementById('f-note').textContent='This is a draft — the form is not submitted.';});
+const panel=document.getElementById('uc-panel');
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function show(i){
+  panel.innerHTML=`<h3>${panels[i][0]}</h3><ul>${panels[i][1].map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn btn-red" href="#form">Book a free workflow review</a>`;
+  tabs.forEach((t,j)=>{t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1;});
+}
+tabs.forEach((t,i)=>{
+  t.addEventListener('click',()=>show(i));
+  t.addEventListener('keydown',e=>{
+    const d=e.key==='ArrowDown'||e.key==='ArrowRight'?1:e.key==='ArrowUp'||e.key==='ArrowLeft'?-1:0;
+    if(d){e.preventDefault();const k=(i+d+tabs.length)%tabs.length;show(k);tabs[k].focus();}
+  });
+});
+show(0);
+document.getElementById('lead').addEventListener('submit',e=>{e.preventDefault();document.getElementById('f-note').textContent='This is a draft, so the form doesn’t send anything.';});
 </script>
-</body></html>
+</body>
+</html>
